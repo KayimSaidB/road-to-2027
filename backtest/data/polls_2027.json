@@ -1,11 +1,122 @@
 [
 {
+"firm": "Ifop",
+"url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+"start": "2026-11-27",
+"date": "2026-11-30",
+"sample": 1690,
+"scenarios": [
+{
+"Nathalie Arthaud": 0.5,
+"Jean-Luc Mélenchon": 17.0,
+"Fabien Roussel": 1.5,
+"Natacha Polony": 1.0,
+"Karim Bouamrane": 0.0,
+"Marine Tondelier": 2.0,
+"Raphaël Glucksmann": 8.0,
+"Gabriel Attal": 3.0,
+"Teddy Riner": 1.5,
+"Édouard Philippe": 8.0,
+"Dominique de Villepin": 2.0,
+"David Lisnard": 15.0,
+"Bruno Retailleau": 3.0,
+"Nicolas Dupont-Aignan": 1.5,
+"Marine Le Pen": 34.0,
+"Éric Zemmour": 2.0
+},
+{
+"Nathalie Arthaud": 0.5,
+"Jean-Luc Mélenchon": 17.5,
+"Fabien Roussel": 2.0,
+"Marine Tondelier": 2.0,
+"Raphaël Glucksmann": 8.0,
+"Gabriel Attal": 3.5,
+"Édouard Philippe": 8.0,
+"Dominique de Villepin": 2.0,
+"David Lisnard": 15.0,
+"Bruno Retailleau": 3.0,
+"Nicolas Dupont-Aignan": 1.5,
+"Marine Le Pen": 35.0,
+"Éric Zemmour": 2.0
+},
+{
+"Nathalie Arthaud": 0.5,
+"Jean-Luc Mélenchon": 17.5,
+"Fabien Roussel": 2.0,
+"Marine Tondelier": 2.5,
+"Raphaël Glucksmann": 9.5,
+"Édouard Philippe": 12.0,
+"Dominique de Villepin": 2.0,
+"David Lisnard": 16.5,
+"Nicolas Dupont-Aignan": 1.5,
+"Marine Le Pen": 36.0,
+"Éric Zemmour": 2.0
+},
+{
+"Nathalie Arthaud": 1.5,
+"Jean-Luc Mélenchon": 20.0,
+"Fabien Roussel": 3.5,
+"Raphaël Glucksmann": 16.0,
+"Gabriel Attal": 13.0,
+"Nicolas Dupont-Aignan": 3.0,
+"Marine Le Pen": 39.0,
+"Éric Zemmour": 4.0
+},
+{
+"Nathalie Arthaud": 1.0,
+"Jean-Luc Mélenchon": 20.0,
+"Fabien Roussel": 3.0,
+"Raphaël Glucksmann": 13.0,
+"Édouard Philippe": 19.0,
+"Nicolas Dupont-Aignan": 3.5,
+"Marine Le Pen": 36.0,
+"Éric Zemmour": 4.5
+},
+{
+"Nathalie Arthaud": 1.0,
+"Jean-Luc Mélenchon": 21.0,
+"Fabien Roussel": 3.5,
+"Raphaël Glucksmann": 17.0,
+"Bruno Retailleau": 13.0,
+"Nicolas Dupont-Aignan": 3.5,
+"Marine Le Pen": 37.0,
+"Éric Zemmour": 4.0
+},
+{
+"Nathalie Arthaud": 1.0,
+"Jean-Luc Mélenchon": 20.0,
+"Fabien Roussel": 3.0,
+"Raphaël Glucksmann": 14.0,
+"David Lisnard": 22.0,
+"Nicolas Dupont-Aignan": 2.5,
+"Marine Le Pen": 34.0,
+"Éric Zemmour": 3.5
+}
+]
+},
+{
 "firm": "OpinionWay",
-"url": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
+"url": "https://www.rcf.fr/articles/actualite/sondage-opinionway-pour-rcf-notre-dame-et-la-vie-la-percee-de-david-lisnard-dans",
 "start": "2026-11-25",
 "date": "2026-11-26",
 "sample": 912,
 "scenarios": [
+{
+"Nathalie Arthaud": 1.0,
+"Jean-Luc Mélenchon": 16.0,
+"Fabien Roussel": 2.0,
+"Marine Tondelier": 2.0,
+"Raphaël Glucksmann": 10.0,
+"Gabriel Attal": 5.0,
+"Teddy Riner": 2.0,
+"Édouard Philippe": 7.0,
+"Dominique de Villepin": 3.0,
+"David Lisnard": 11.0,
+"Bruno Retailleau": 4.0,
+"Nicolas Dupont-Aignan": 1.0,
+"Marine Le Pen": 33.0,
+"Éric Zemmour": 3.0
+},
 {
 "Nathalie Arthaud": 1.0,
 "Jean-Luc Mélenchon": 16.0,

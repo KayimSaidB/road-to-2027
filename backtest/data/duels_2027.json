@@ -1,4 +1,32 @@
 {
+"Lisnard vs. Le Pen": [
+{
+"firm": "Ifop",
+"url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+"start": "2026-11-27",
+"date": "2026-11-30",
+"sample": 1694,
+"scenarios": [
+{
+"David Lisnard": 47.0,
+"Marine Le Pen": 53.0
+}
+]
+},
+{
+"firm": "OpinionWay",
+"url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
+"start": "2026-11-25",
+"date": "2026-11-26",
+"sample": 912,
+"scenarios": [
+{
+"David Lisnard": 45.0,
+"Marine Le Pen": 55.0
+}
+]
+}
+],
 "Philippe vs. Le Pen": [
 {
 "firm": "Harris Interactive",
@@ -848,21 +876,6 @@
 {
 "Jean-Luc Mélenchon": 36.0,
 "Marine Le Pen": 64.0
-}
-]
-}
-],
-"Lisnard vs. Le Pen": [
-{
-"firm": "OpinionWay",
-"url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
-"start": "2026-11-25",
-"date": "2026-11-26",
-"sample": 912,
-"scenarios": [
-{
-"David Lisnard": 45.0,
-"Marine Le Pen": 55.0
 }
 ]
 }
