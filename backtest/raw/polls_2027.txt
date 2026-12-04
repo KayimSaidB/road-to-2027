@@ -1,6 +1,5 @@
 {{Short description|none}}
 {{more footnotes needed|date=July 2024}}
-{{Cleanup reorganize|date=July 2026|reason=calling Bardella a scenario is achronistic}}
 This page lists public opinion polls conducted for the [[2027 French presidential election]]. The first round is scheduled to be held on 18 April 2027.
 
 == First round ==
@@ -21,15 +20,13 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! {{vert header|mw=35px|stp=1|[[Jean-Luc Mélenchon]]}}
 ! {{vert header|mw=35px|stp=1|[[Fabien Roussel]]}}
 ! {{vert header|mw=35px|stp=1|[[Natacha Polony]]}}
-! {{vert header|mw=35px|stp=1|[[Karim Bouamrane]]}}
-! {{vert header|mw=35px|stp=1|[[Marine Tondelier]]}}
 ! {{vert header|mw=35px|stp=1|[[Raphaël Glucksmann]]}}
 ! {{vert header|mw=35px|stp=1|[[Gabriel Attal]]}}
 ! {{vert header|mw=35px|stp=1|[[Teddy Riner]]}}
+! {{vert header|mw=35px|stp=1|[[Dominique de Villepin]]}}
 ! {{vert header|mw=35px|stp=1|[[Édouard Philippe]]}}
 ! {{vert header|mw=35px|stp=1|[[Bruno Retailleau]]}}
 ! {{vert header|mw=35px|stp=1|[[David Lisnard]]}}
-! {{vert header|mw=35px|stp=1|[[Dominique de Villepin]]}}
 ! {{vert header|mw=35px|stp=1|[[Nicolas Dupont-Aignan]]}}
 ! {{vert header|mw=35px|stp=1|[[Marine Le Pen]]}}
 ! {{vert header|mw=35px|stp=1|[[Florian Philippot]]}}
@@ -40,20 +37,22 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! style="background:{{party color|La France Insoumise}};"|
 ! style="background:{{party color|French Communist Party}};"|
 ! style="background:{{party color|Picardie debout}};"|
-! style="background:{{party color|Socialist Party (France)}};"|
-! style="background:{{party color|Europe Ecology – The Greens}};"|
 ! style="background:{{party color|Miscellaneous left}};" |
 ! style="background:{{party color|Together (coalition)}};"|
 ! style="background:{{party color|Independent}};"|
+! style="background:{{party color|United Republic}};" |
 ! style="background:{{party color|Horizons (political party)}};"|
 ! style="background:{{party color|The Republicans (France)}};"|
-! style="background:{{party color|New Energy (France)}};"|
-! style="background:{{party color|United Republic}};" |
+! style="background:{{party color|Liberal Democracy (France)}};"|
 ! style="background:{{party color|Debout la France}};" |
 ! style="background:{{party color|National Rally (France)}};"|
 ! style="background:{{party color|The Patriots (France)}};" |
 ! style="background:{{party color|Popular Republican Union (2007)}};" |
 ! style="background:{{party color|Reconquête (political party)}};"|
+|-
+|
+| 3 Dec 2026
+| colspan="20" |[[Karim Bouamrane]] withdraws from the race and endorses Glucksmann.
 |-
 |}
 
@@ -97,12 +96,178 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! style="background:{{party color|Together (coalition)}};" |
 ! style="background:{{party color|Horizons (political party)}};"|
 ! style="background:{{party color|United Republic}};" |
-! style="background:{{party color|New Energy (France)}};"|
+! style="background:{{party color|Liberal Democracy (France)}};"|
 ! style="background:{{party color|The Republicans (France)}};"|
 ! style="background:{{party color|Debout la France}};" |
 ! style="background:{{party color|National Rally (France)}};"|
 ! style="background:{{party color|Popular Republican Union (2007)}};" |
 ! style="background:{{party color|Reconquête (political party)}};"|
+|-
+| rowspan="7" style="background:#FFCCCC;" |[https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf Ifop]
+| rowspan="7" {{Opdrts|27|30|Nov|2026|year}}
+| rowspan="7"|1,690
+|0.5%
+| style="background:#E6D8F3;" | '''17%'''
+|1.5%
+|1%
+| –
+|0%
+|2%
+|8%
+|3%
+|1.5%
+| –
+|8%
+|2%
+|15%
+|3%
+|1.5%
+| style="background:#C1CCE1;" | '''34%'''
+| –
+|2%
+|-
+|0.5%
+| style="background:#E6D8F3;" | '''17.5%'''
+|2%
+| –
+| –
+| –
+|2%
+|8%
+|3.5%
+| –
+| –
+|8%
+|2%
+|15%
+|3%
+|1.5%
+| style="background:#C1CCE1;" | '''35%'''
+| –
+|2%
+|-
+|0.5%
+| style="background:#E6D8F3;" | '''17.5%'''
+|2%
+| –
+| –
+| –
+|2.5%
+|9.5%
+| –
+| –
+| –
+|12%
+|2%
+|16.5%
+| –
+|1.5%
+| style="background:#C1CCE1;" | '''36%'''
+| –
+|2%
+|-
+|1.5%
+| style="background:#E6D8F3;" | '''20%'''
+|3.5%
+| –
+| –
+| –
+| –
+|16%
+|13%
+| –
+| –
+| –
+| –
+| –
+| –
+|3%
+| style="background:#C1CCE1;" | '''39%'''
+| –
+|4%
+|-
+|1%
+| style="background:#E6D8F3;" | '''20%'''
+|3%
+| –
+| –
+| –
+| –
+|13%
+| –
+| –
+| –
+|19%
+| –
+| –
+| –
+|3.5%
+| style="background:#C1CCE1;" | '''36%'''
+| –
+|4.5%
+|-
+|1%
+| style="background:#E6D8F3;" | '''21%'''
+|3.5%
+| –
+| –
+| –
+| –
+|17%
+| –
+| –
+| –
+| –
+| –
+| –
+|13%
+|3.5%
+| style="background:#C1CCE1;" | '''37%'''
+| –
+|4%
+|-
+|1%
+|20%
+|3%
+| –
+| –
+| –
+| –
+|14%
+| –
+| –
+| –
+| –
+| –
+| style="background:#DFF2FF;"| '''22%'''
+| –
+|2.5%
+| style="background:#C1CCE1;" | '''34%'''
+| –
+|3.5%
+|-
+| rowspan="1" style="background:#80fcd4;" ;"| [https://www.rcf.fr/articles/actualite/sondage-opinionway-pour-rcf-notre-dame-et-la-vie-la-percee-de-david-lisnard-dans OpinionWay]
+| rowspan="1" {{Opdrts|25|26|Nov|2026|year}}
+| rowspan="1"|912
+|1%
+| style="background:#E6D8F3;" | '''16%'''
+|2%
+|–
+|–
+|–
+|2%
+|10%
+|5%
+|2%
+|–
+|7%
+|3%
+|11%
+|4%
+|1%
+| style="background:#C1CCE1;" | '''33%'''
+|–
+|3%
 |-
 | rowspan="1" style="background:#80fcd4;" ;"| [https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e OpinionWay]
 | rowspan="1" {{Opdrts|25|26|Nov|2026|year}}
@@ -410,7 +575,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |-
 |
 | 16 Nov 2026
-| colspan="20" |Second debate of 5 candidates : Attal, Glucksmann, Le Pen, Mélenchon and Retailleau on [[La Chaîne Info|LCI]].
+| colspan="20" |Second debate of 5 candidates: Attal, Glucksmann, Le Pen, Mélenchon and Retailleau on [[La Chaîne Info|LCI]].
 |-
 | rowspan="6" style="background:#FFCCCC;" |[https://www.tf1info.fr/politique/elections/presidentielle/en-direct-election-presidentielle-2027-en-panne-dans-les-sondages-edouard-philippe-presente-son-projet-a-date-conference-de-presse-2476527.html Ifop]
 | rowspan="6" {{Opdrts|13|16|Nov|2026|year}}
@@ -1059,7 +1224,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! style="background:{{party color|Together (coalition)}};"|
 ! style="background:{{party color|Horizons (political party)}};"|
 ! style="background:{{party color|United Republic}};" |
-! style="background:{{party color|New Energy (France)}};"|
+! style="background:{{party color|Liberal Democracy (France)}};"|
 ! style="background:{{party color|The Republicans (France)}};"|
 ! style="background:{{party color|Debout la République}};"|
 ! style="background:{{party color|National Rally (France)}};"|
@@ -2177,7 +2342,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! style="background:{{party color|Horizons (political party)}};"|
 ! style="background:{{party color|United Republic}};" |
 ! style="background:{{party color|The Republicans (France)}};"|
-! style="background:{{party color|The Republicans (France)}};"|
+! style="background:{{party color|Union for French Democracy}};"|
 ! style="background:{{party color|The Republicans (France)}};"|
 ! style="background:{{party color|Debout la France}};" |
 ! style="background:{{party color|National Rally (France)}};"|
@@ -6905,6 +7070,34 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 == Second round ==
 This round occurs if no candidate earns an absolute majority of the votes (excluding blank and void ballots) in the first round. The two candidates who receive the most votes in the first round move on to the second round with the candidate who receives the most votes being declared the winner.
 
+=== Lisnard vs. Le Pen ===
+{| class="wikitable sortable" style="text-align:center;font-size:95%;line-height:14px;"
+|- 
+! rowspan="3" | Polling<br />firm
+! rowspan="3" |Fieldwork<br />date
+! rowspan="3" | Sample<br />size
+![[File:David Lisnard en 2026.jpg|80x80px]]
+![[File:Marine Le Pen à Mormant-sur-Vernisson le 9 juin 2025 (cropped).jpg|80x80px]]
+|-
+!{{small|[[David Lisnard|Lisnard]]<br/>{{small|[[New Energy (France)|NE]]}}}}
+!{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
+|-
+! style="background:{{party color|New Energy (France)}};" |
+! style="background:{{party color|National Rally (France)}};" |
+|-
+| style="background:#FFCCCC;"|[https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf Ifop]
+| {{Opdrts|27|30|Nov|2026|year}}
+| 1,694
+|47%
+|style="background:#C1CCE1;" |'''53%'''
+|-
+| style="background:#80fcd4;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf OpinionWay]
+| {{Opdrts|25|26|Nov|2026|year}}
+| 912
+|45%
+|style="background:#C1CCE1;" |'''55%'''
+|}
+
 ===Philippe vs. Le Pen===
 {| class="wikitable sortable" style="text-align:center;font-size:95%;line-height:14px;"
 |- 
@@ -6912,7 +7105,7 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 ! rowspan="3" |Fieldwork<br />date
 ! rowspan="3" | Sample<br />size
 ![[File:Edouard Philippe 3x4 crop.jpg|80x80px]]
-![[File:Marine Le Pen VIVA 24 (cropped).jpg|80x80px]]
+![[File:Marine Le Pen à Mormant-sur-Vernisson le 9 juin 2025 (cropped).jpg|80x80px]]
 |-
 !{{small|[[Édouard Philippe|Philippe]]<br/>{{small|[[Horizons (political party)|HOR]]}}}}
 !{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
@@ -7060,7 +7253,7 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 ! rowspan="3" |Fieldwork<br />date
 ! rowspan="3" | Sample<br />size
 ![[File:Gabriel Attal 2025 (close crop).jpg|80x80px]]
-![[File:Marine Le Pen VIVA 24 (cropped).jpg|80x80px]]
+![[File:Marine Le Pen à Mormant-sur-Vernisson le 9 juin 2025 (cropped).jpg|80x80px]]
 |-
 !{{small|[[Gabriel Attal|Attal]]<br/>{{small|[[Renaissance (French political party)|RE]]}}}}
 !{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
@@ -7148,7 +7341,7 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 ! rowspan="3" |Fieldwork<br />date
 ! rowspan="3" | Sample<br />size
 ![[File:1720448398743 20240708 GLUCKSMANN Raphael FR 006.jpg|80x80px]]
-![[File:Marine Le Pen VIVA 24 (cropped).jpg|80x80px]]
+![[File:Marine Le Pen à Mormant-sur-Vernisson le 9 juin 2025 (cropped).jpg|80x80px]]
 |-
 !{{small|[[Raphaël Glucksmann|Glucksmann]]<br/>{{small|[[Place Publique|PP]]}}}}
 !{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
@@ -7225,7 +7418,7 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 ! rowspan="3" |Fieldwork<br />date
 ! rowspan="3" | Sample<br />size
 ![[File:Mélenchon 2027 - 55262255527 (cropped 3-4) (cropped).png|80x80px]]
-![[File:Marine Le Pen VIVA 24 (cropped).jpg|80x80px]]
+![[File:Marine Le Pen à Mormant-sur-Vernisson le 9 juin 2025 (cropped).jpg|80x80px]]
 |-
 ! style="background:{{party color|La France Insoumise}};" |
 ! style="background:{{party color|National Rally (France)}};" |
@@ -7360,28 +7553,6 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 | style="background:#C1CCE1;" |'''64%'''
 |}
 
-=== Lisnard vs. Le Pen ===
-{| class="wikitable sortable" style="text-align:center;font-size:95%;line-height:14px;"
-|- 
-! rowspan="3" | Polling<br />firm
-! rowspan="3" |Fieldwork<br />date
-! rowspan="3" | Sample<br />size
-![[File:David Lisnard en 2026.jpg|80x80px]]
-![[File:Marine Le Pen VIVA 24 (cropped).jpg|80x80px]]
-|-
-!{{small|[[David Lisnard|Lisnard]]<br/>{{small|[[New Energy (France)|NE]]}}}}
-!{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
-|-
-! style="background:{{party color|New Energy (France)}};" |
-! style="background:{{party color|National Rally (France)}};" |
-|-
-| style="background:#80fcd4;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf OpinionWay]
-| {{Opdrts|25|26|Nov|2026|year}}
-| 912
-|45%
-|style="background:#C1CCE1;" |'''55%'''
-|}
-
 === Hollande vs. Le Pen ===
 {| class="wikitable sortable" style="text-align:center;font-size:95%;line-height:14px;"
 |- 
@@ -7389,7 +7560,7 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 ! rowspan="3" |Fieldwork<br />date
 ! rowspan="3" | Sample<br />size
 ![[File:François Hollande - 2017 (27869823159) (cropped 2).jpg|80x80px]]
-![[File:Marine Le Pen VIVA 24 (cropped).jpg|80x80px]]
+![[File:Marine Le Pen à Mormant-sur-Vernisson le 9 juin 2025 (cropped).jpg|80x80px]]
 |-
 !{{small|[[François Hollande|Hollande]]<br/>{{small|[[Parti Socialiste (France)|PS]]}}}}
 !{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
@@ -7417,7 +7588,7 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 ! rowspan="3" |Fieldwork<br />date
 ! rowspan="3" | Sample<br />size
 ![[File:Bruno Retailleau - Ministre de l'Intérieur français (cropped).jpg|80x80px]]
-![[File:Marine Le Pen VIVA 24 (cropped).jpg|80x80px]]
+![[File:Marine Le Pen à Mormant-sur-Vernisson le 9 juin 2025 (cropped).jpg|80x80px]]
 |-
 !{{small|[[Bruno Retailleau|Retailleau]]<br/>{{small|[[The Republicans (France)|LR]]}}}}
 !{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
@@ -10177,7 +10348,7 @@ date
 size
 ! rowspan="3" |Abstention
 ![[File:Emmanuel_Macron_in_2019(cropped).jpg|80x80px]]
-![[File:Marine Le Pen VIVA 24 (cropped).jpg|80x80px]]
+![[File:Marine Le Pen à Mormant-sur-Vernisson le 9 juin 2025 (cropped).jpg|80x80px]]
 |-
 !{{small|[[Emmanuel Macron|Macron]]<br/>{{small|[[Renaissance (French political party)|RE]]}}}}
 !{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
