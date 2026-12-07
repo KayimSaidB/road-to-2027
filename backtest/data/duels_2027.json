@@ -1,6 +1,19 @@
 {
 "Lisnard vs. Le Pen": [
 {
+"firm": "Harris Interactive",
+"url": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf",
+"start": "2026-12-02",
+"date": "2026-12-03",
+"sample": 2103,
+"scenarios": [
+{
+"David Lisnard": 50.0,
+"Marine Le Pen": 50.0
+}
+]
+},
+{
 "firm": "Ifop",
 "url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
 "start": "2026-11-27",
@@ -606,6 +619,19 @@
 }
 ],
 "Mélenchon vs. Le Pen": [
+{
+"firm": "Harris Interactive",
+"url": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf",
+"start": "2026-12-02",
+"date": "2026-12-03",
+"sample": 2103,
+"scenarios": [
+{
+"Jean-Luc Mélenchon": 31.0,
+"Marine Le Pen": 69.0
+}
+]
+},
 {
 "firm": "Harris Interactive",
 "url": "https://tolunacorporate.com/wp-content/uploads/2026/11/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-10-M6-RTL-LExpress-23-novembre-2026.pdf",
