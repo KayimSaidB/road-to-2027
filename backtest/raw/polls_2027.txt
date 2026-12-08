@@ -20,13 +20,14 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! {{vert header|mw=35px|stp=1|[[Jean-Luc Mélenchon]]}}
 ! {{vert header|mw=35px|stp=1|[[Fabien Roussel]]}}
 ! {{vert header|mw=35px|stp=1|[[Natacha Polony]]}}
+! {{vert header|mw=35px|stp=1|[[Marine Tondelier]]}}
 ! {{vert header|mw=35px|stp=1|[[Raphaël Glucksmann]]}}
 ! {{vert header|mw=35px|stp=1|[[Gabriel Attal]]}}
 ! {{vert header|mw=35px|stp=1|[[Teddy Riner]]}}
 ! {{vert header|mw=35px|stp=1|[[Dominique de Villepin]]}}
 ! {{vert header|mw=35px|stp=1|[[Édouard Philippe]]}}
-! {{vert header|mw=35px|stp=1|[[Bruno Retailleau]]}}
 ! {{vert header|mw=35px|stp=1|[[David Lisnard]]}}
+! {{vert header|mw=35px|stp=1|[[Bruno Retailleau]]}}
 ! {{vert header|mw=35px|stp=1|[[Nicolas Dupont-Aignan]]}}
 ! {{vert header|mw=35px|stp=1|[[Marine Le Pen]]}}
 ! {{vert header|mw=35px|stp=1|[[Florian Philippot]]}}
@@ -37,18 +38,229 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! style="background:{{party color|La France Insoumise}};"|
 ! style="background:{{party color|French Communist Party}};"|
 ! style="background:{{party color|Picardie debout}};"|
+! style="background:{{party color|Europe Ecology – The Greens}};"|
 ! style="background:{{party color|Miscellaneous left}};" |
 ! style="background:{{party color|Together (coalition)}};"|
 ! style="background:{{party color|Independent}};"|
 ! style="background:{{party color|United Republic}};" |
 ! style="background:{{party color|Horizons (political party)}};"|
+! style="background:{{party color|New Energy (France)}};"|
 ! style="background:{{party color|The Republicans (France)}};"|
-! style="background:{{party color|Liberal Democracy (France)}};"|
 ! style="background:{{party color|Debout la France}};" |
 ! style="background:{{party color|National Rally (France)}};"|
 ! style="background:{{party color|The Patriots (France)}};" |
 ! style="background:{{party color|Popular Republican Union (2007)}};" |
 ! style="background:{{party color|Reconquête (political party)}};"|
+|-
+|
+| 4 Dec 2026
+| colspan="20" |Third debate of 5 candidates: Le Pen, Retailleau, Attal, Philippe and Glucksmann on [[BFM TV|BFM]].
+|-
+| rowspan="6" style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf Harris Interactive]
+| rowspan="6" {{Opdrts|2|3|Dec|2026|year}}
+| rowspan="6"|2,103
+| rowspan="6"|
+|1%
+| style="background:#E6D8F3;" | '''17%'''
+|1%
+| –
+|1%
+|9%
+|5%
+|1%
+|2%
+|6%
+|16%
+|4%
+|1%
+| style="background:#C1CCE1;" | '''31%'''
+| –
+| –
+|5%
+|-
+|1%
+| style="background:#E6D8F3;" | '''17%'''
+|1%
+| –
+| –
+|10%
+|5%
+|1%
+|2%
+|6%
+|16%
+|4%
+|1%
+| style="background:#C1CCE1;" | '''31%'''
+| –
+| –
+|5%
+|-
+|1%
+| style="background:#E6D8F3;" | '''18%'''
+|1%
+| –
+|1%
+|10%
+| –
+|1%
+|2%
+|8%
+| style="background:#EEE8AA;"| '''18%'''
+|3%
+|1%
+| style="background:#C1CCE1;" | '''32%'''
+| –
+| –
+|4%
+|-
+|1%
+| style="background:#E6D8F3;" | '''18%'''
+|2%
+| –
+| –
+|10%
+| –
+|1%
+|2%
+|8%
+|16%
+|4%
+|1%
+| style="background:#C1CCE1;" | '''32%'''
+| –
+| –
+|4%
+|-
+|1%
+| style="background:#E6D8F3;" | '''17%'''
+|2%
+| –
+|1%
+|11%
+|6%
+|1%
+|2%
+| –
+|16%
+|5%
+|1%
+| style="background:#C1CCE1;" | '''33%'''
+| –
+| –
+|4%
+|-
+|1%
+| style="background:#E6D8F3;" | '''18%'''
+|2%
+| –
+| –
+|11%
+|6%
+|1%
+|2%
+| –
+|17%
+|4%
+|1%
+| style="background:#C1CCE1;" | '''33%'''
+| –
+| –
+|4%
+|-
+| rowspan="5" style="background:#04FBF4;"|[https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf Ipsos]
+| rowspan="5" {{Opdrts|26|3|Dec|2026|year}}
+| rowspan="5"|12,490
+| rowspan="5"|33%
+|0.5%
+| style="background:#E6D8F3;" | '''17.5%'''
+|2%
+|1%
+|2.5%
+|11%
+|3%
+|1.5%
+|2.5%
+|7.5%
+|13.5%
+|3%
+|2%
+| style="background:#C1CCE1;" | '''29.5%'''
+| –
+| –
+|3%
+|-
+|0.5%
+| style="background:#E6D8F3;" | '''17.5%'''
+|2%
+| –
+|3%
+|12%
+| –
+|2%
+|3%
+|9.5%
+|15.5%
+| –
+|2%
+| style="background:#C1CCE1;" | '''30%'''
+| –
+| –
+|3%
+|-
+|0.5%
+| style="background:#E6D8F3;" | '''17.5%'''
+|2%
+| –
+|3%
+|13%
+|6%
+|2%
+|3.5%
+| –
+|17%
+| –
+|2%
+| style="background:#C1CCE1;" | '''30.5%'''
+| –
+| –
+|3%
+|-
+|0.5%
+| style="background:#E6D8F3;" | '''17.5%'''
+|2%
+| –
+|3%
+|13%
+| –
+|2.5%
+|3.5%
+|12%
+| –
+|7%
+|2%
+| style="background:#C1CCE1;" | '''33.5%'''
+| –
+| –
+|3.5%
+|-
+|0.5%
+| style="background:#E6D8F3;" | '''17.5%'''
+|2%
+| –
+|3%
+|14%
+|7.5%
+|3%
+|4%
+| –
+| –
+|9%
+|2%
+| style="background:#C1CCE1;" | '''34%'''
+| –
+| –
+|3.5%
 |-
 |
 | 3 Dec 2026
@@ -96,7 +308,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! style="background:{{party color|Together (coalition)}};" |
 ! style="background:{{party color|Horizons (political party)}};"|
 ! style="background:{{party color|United Republic}};" |
-! style="background:{{party color|Liberal Democracy (France)}};"|
+! style="background:{{party color|New Energy (France)}};"|
 ! style="background:{{party color|The Republicans (France)}};"|
 ! style="background:{{party color|Debout la France}};" |
 ! style="background:{{party color|National Rally (France)}};"|
@@ -239,7 +451,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 | –
 | –
 | –
-| style="background:#DFF2FF;"| '''22%'''
+| style="background:#EEE8AA;"| '''22%'''
 | –
 |2.5%
 | style="background:#C1CCE1;" | '''34%'''
@@ -1224,7 +1436,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! style="background:{{party color|Together (coalition)}};"|
 ! style="background:{{party color|Horizons (political party)}};"|
 ! style="background:{{party color|United Republic}};" |
-! style="background:{{party color|Liberal Democracy (France)}};"|
+! style="background:{{party color|New Energy (France)}};"|
 ! style="background:{{party color|The Republicans (France)}};"|
 ! style="background:{{party color|Debout la République}};"|
 ! style="background:{{party color|National Rally (France)}};"|
@@ -2342,7 +2554,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! style="background:{{party color|Horizons (political party)}};"|
 ! style="background:{{party color|United Republic}};" |
 ! style="background:{{party color|The Republicans (France)}};"|
-! style="background:{{party color|Union for French Democracy}};"|
+! style="background:{{party color|New Energy (France)}};"|
 ! style="background:{{party color|The Republicans (France)}};"|
 ! style="background:{{party color|Debout la France}};" |
 ! style="background:{{party color|National Rally (France)}};"|
@@ -7085,6 +7297,12 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 ! style="background:{{party color|New Energy (France)}};" |
 ! style="background:{{party color|National Rally (France)}};" |
 |-
+| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf Harris Interactive]
+| {{Opdrts|2|3|December|2026|year}}
+| 2,103
+|style="background:#EEE8AA;"| '''50%'''
+|style="background:#C1CCE1;" |'''50%'''
+|-
 | style="background:#FFCCCC;"|[https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf Ifop]
 | {{Opdrts|27|30|Nov|2026|year}}
 | 1,694
@@ -7425,6 +7643,12 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 |-
 !{{small|[[Jean-Luc Mélenchon|Mélenchon]]<br/>{{small|[[La France Insoumise|LFI]]}}}}
 !{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
+|-
+| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf Harris Interactive]
+| {{Opdrts|2|3|December|2026|year}}
+| 2,103
+|31%
+|style="background:#C1CCE1;" |'''69%'''
 |-
 | style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/11/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-10-M6-RTL-LExpress-23-novembre-2026.pdf Harris Interactive]
 | {{Opdrts|18|19|November|2026|year}}
