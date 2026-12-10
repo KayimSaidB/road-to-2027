@@ -44,7 +44,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! style="background:{{party color|Independent}};"|
 ! style="background:{{party color|United Republic}};" |
 ! style="background:{{party color|Horizons (political party)}};"|
-! style="background:{{party color|New Energy (France)}};"|
+! style="background:{{party color|Miscellaneous right}};"|
 ! style="background:{{party color|The Republicans (France)}};"|
 ! style="background:{{party color|Debout la France}};" |
 ! style="background:{{party color|National Rally (France)}};"|
@@ -52,9 +52,219 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! style="background:{{party color|Popular Republican Union (2007)}};" |
 ! style="background:{{party color|Reconquête (political party)}};"|
 |-
+| rowspan="3" style="background:#80fcd4;" |[https://www.lesechos.fr/elections/presidentielle/sondage-presidentielle-2027-tous-les-resultats-du-barometre-presitrack-2250959 Opinionway]
+| rowspan="3" {{Opdrts|8|9|Dec|2026|year}}
+| rowspan="3"|945
+| rowspan="3"|
+|1%
+| style="background:#E6D8F3;" | '''18%'''
+|1%
+| –
+|1%
+|12%
+|2%
+|1%
+|1%
+|7%
+|16%
+|3%
+|1%
+| style="background:#C1CCE1;" | '''34%'''
+| –
+| –
+|3%
+|-
+|1%
+| style="background:#E6D8F3;" | '''17%'''
+|1%
+| –
+|1%
+|12%
+| –
+|1%
+|2%
+|9%
+|16%
+|3%
+|1%
+| style="background:#C1CCE1;" | '''34%'''
+| –
+| –
+|3%
+|-
+|1%
+| style="background:#E6D8F3;" | '''18%'''
+|2%
+| –
+| –
+|12%
+| –
+|1%
+|2%
+|8%
+| style="background:#DFF2FF;"| '''18%'''
+| –
+|1%
+| style="background:#C1CCE1;" | '''35%'''
+| –
+| –
+|3%
+|-
+| rowspan="5" style="background:#FFCCCC;"|[https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/ Ifop]
+| rowspan="5" {{Opdrts|7|9|Dec|2026|year}}
+| rowspan="5"|1,884
+| rowspan="5"|33%
+|0%
+| style="background:#E6D8F3;" | '''18%'''
+|2%
+|1%
+|1.5%
+|10%
+|3%
+|1.5%
+|1.5%
+|7%
+|17%
+|2%
+|2%
+| style="background:#C1CCE1;" | '''31%'''
+| –
+| –
+|3%
+|-
+|0.5%
+| style="background:#E6D8F3;" | '''18.5%'''
+|2%
+| –
+| –
+|11%
+|3%
+|2%
+|2%
+|7%
+|18%
+|2%
+|1%
+| style="background:#C1CCE1;" | '''32%'''
+| –
+| –
+|3%
+|-
+|0.5%
+| style="background:#E6D8F3;" | '''17.5%'''
+|2%
+| –
+|3%
+|13%
+|6%
+|2%
+|3.5%
+| –
+| style="background:#DFF2FF;"| '''19%'''
+| –
+|2%
+| style="background:#C1CCE1;" | '''30.5%'''
+| –
+| –
+|3%
+|-
+|0.5%
+| style="background:#E6D8F3;" | '''17.5%'''
+|2%
+| –
+|3%
+|13%
+| –
+|2.5%
+|3.5%
+|12%
+| –
+|7%
+|2%
+| style="background:#C1CCE1;" | '''33.5%'''
+| –
+| –
+|3.5%
+|-
+|0.5%
+|21%
+|3%
+| –
+| –
+|15%
+| –
+|3%
+|4%
+| –
+| style="background:#DFF2FF;"| '''23%'''
+| –
+|2%
+| style="background:#C1CCE1;" | '''32%'''
+| –
+| –
+|3.5%
+|-
 |
 | 4 Dec 2026
 | colspan="20" |Third debate of 5 candidates: Le Pen, Retailleau, Attal, Philippe and Glucksmann on [[BFM TV|BFM]].
+|-
+| rowspan="3" style="background:#FFCCFF;" |[https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/ Odoxa]
+| rowspan="3" {{Opdrts|2|3|Dec|2026|year}}
+| rowspan="3"|1,302
+| rowspan="3"|
+|0.5%
+| style="background:#E6D8F3;" | '''19.5%'''
+|1%
+| –
+|2%
+|11.5%
+| –
+|3%
+| –
+|9%
+|17.5%
+| –
+|2%
+| style="background:#C1CCE1;" | '''30.5%'''
+| –
+| –
+|3.5%
+|-
+|1%
+| style="background:#E6D8F3;" | '''21%'''
+|1%
+| –
+|1.5%
+|13%
+| –
+|3%
+| –
+|15.5%
+| –
+| –
+|2%
+| style="background:#C1CCE1;" | '''37%'''
+| –
+| –
+|5%
+|-
+|1%
+| style="background:#E6D8F3;" | '''21%'''
+|1%
+| –
+|1.5%
+|14%
+| –
+|3.5%
+| –
+| –
+|20%
+| –
+|2%
+| style="background:#C1CCE1;" | '''31.5%'''
+| –
+| –
+|4.5%
 |-
 | rowspan="6" style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf Harris Interactive]
 | rowspan="6" {{Opdrts|2|3|Dec|2026|year}}
@@ -106,7 +316,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |1%
 |2%
 |8%
-| style="background:#EEE8AA;"| '''18%'''
+| style="background:#DFF2FF;"| '''18%'''
 |3%
 |1%
 | style="background:#C1CCE1;" | '''32%'''
@@ -308,7 +518,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! style="background:{{party color|Together (coalition)}};" |
 ! style="background:{{party color|Horizons (political party)}};"|
 ! style="background:{{party color|United Republic}};" |
-! style="background:{{party color|New Energy (France)}};"|
+! style="background:{{party color|Miscellaneous right}};"|
 ! style="background:{{party color|The Republicans (France)}};"|
 ! style="background:{{party color|Debout la France}};" |
 ! style="background:{{party color|National Rally (France)}};"|
@@ -451,7 +661,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 | –
 | –
 | –
-| style="background:#EEE8AA;"| '''22%'''
+| style="background:#DFF2FF;"| '''22%'''
 | –
 |2.5%
 | style="background:#C1CCE1;" | '''34%'''
@@ -1436,7 +1646,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! style="background:{{party color|Together (coalition)}};"|
 ! style="background:{{party color|Horizons (political party)}};"|
 ! style="background:{{party color|United Republic}};" |
-! style="background:{{party color|New Energy (France)}};"|
+! style="background:{{party color|Miscellaneous right}};"|
 ! style="background:{{party color|The Republicans (France)}};"|
 ! style="background:{{party color|Debout la République}};"|
 ! style="background:{{party color|National Rally (France)}};"|
@@ -2554,7 +2764,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! style="background:{{party color|Horizons (political party)}};"|
 ! style="background:{{party color|United Republic}};" |
 ! style="background:{{party color|The Republicans (France)}};"|
-! style="background:{{party color|New Energy (France)}};"|
+! style="background:{{party color|Miscellaneous right}};"|
 ! style="background:{{party color|The Republicans (France)}};"|
 ! style="background:{{party color|Debout la France}};" |
 ! style="background:{{party color|National Rally (France)}};"|
@@ -7294,14 +7504,20 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 !{{small|[[David Lisnard|Lisnard]]<br/>{{small|[[New Energy (France)|NE]]}}}}
 !{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
 |-
-! style="background:{{party color|New Energy (France)}};" |
+! style="background:{{party color|Miscellaneous right}};"|
 ! style="background:{{party color|National Rally (France)}};" |
+|-
+| style="background:#FFCCFF;" |[https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf Odoxa]
+| {{Opdrts|2|3|December|2026|year}}
+| 1,303
+| style="background:#DFF2FF;"| '''53%'''
+|47%
 |-
 | style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf Harris Interactive]
 | {{Opdrts|2|3|December|2026|year}}
 | 2,103
-|style="background:#EEE8AA;"| '''50%'''
-|style="background:#C1CCE1;" |'''50%'''
+| style="background:#DFF2FF;"| '''50%'''
+| style="background:#C1CCE1;" |'''50%'''
 |-
 | style="background:#FFCCCC;"|[https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf Ifop]
 | {{Opdrts|27|30|Nov|2026|year}}
@@ -7314,6 +7530,154 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 | 912
 |45%
 |style="background:#C1CCE1;" |'''55%'''
+|}
+
+=== Mélenchon vs. Le Pen ===
+{| class="wikitable sortable" style="text-align:center;font-size:95%;line-height:14px;"
+|- 
+! rowspan="3" | Polling<br />firm
+! rowspan="3" |Fieldwork<br />date
+! rowspan="3" | Sample<br />size
+![[File:Jean-Luc Mélenchon 2022 (cropped).jpg|86x86px]]
+![[File:Marine Le Pen à Mormant-sur-Vernisson le 9 juin 2025 (cropped).jpg|80x80px]]
+|-
+! style="background:{{party color|La France Insoumise}};" |
+! style="background:{{party color|National Rally (France)}};" |
+|-
+!{{small|[[Jean-Luc Mélenchon|Mélenchon]]<br/>{{small|[[La France Insoumise|LFI]]}}}}
+!{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
+|-
+| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf Harris Interactive]
+| {{Opdrts|2|3|December|2026|year}}
+| 2,103
+|31%
+|style="background:#C1CCE1;" |'''69%'''
+|-
+| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/11/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-10-M6-RTL-LExpress-23-novembre-2026.pdf Harris Interactive]
+| {{Opdrts|18|19|November|2026|year}}
+| 2,088
+|35%
+|style="background:#C1CCE1;" |'''65%'''
+|-
+|style="background:#fff89c;"|[https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-sur-la-presidentielle-2027-edouard-philippe-atteint-la-cote-d-alerte_360406.html YouGov]
+| {{Opdrts|12|17|Nov|2026|year}}
+| 952
+|37%
+|style="background:#C1CCE1;" |'''63%'''
+|-
+| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/11/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-9-M6-RTL-9-novembre-2026.pdf Harris Interactive]
+| {{Opdrts|3|5|November|2026|year}}
+| 2,101
+|32%
+|style="background:#C1CCE1;" |'''68%'''
+|-
+| style="background:#80fcd4;"|[https://www.opinion-way.com/wp-content/uploads/2026/10/OpinionWay-pour-CNEWS-Les-intentions-de-vote-a-lelection-presidentielle-2027-22-octobre-2026.pdf OpinionWay]
+| {{Opdrts|21|22|Oct|2026|year}}
+| 973
+|31%
+|style="background:#C1CCE1;" |'''69%'''
+|-
+| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/10/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-8-M6-RTL-23-octobre-2026-1.pdf Harris Interactive]
+| {{Opdrts|19|21|October|2026|year}}
+| 2,094
+|30%
+|style="background:#C1CCE1;" |'''70%'''
+|-
+| style="background:#FFCCCC;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf Ifop]
+| {{Opdrts|17|19|Oct|2026|year}}
+| 1,928
+|32%
+|style="background:#C1CCE1;" |'''68%'''
+|-
+| style="background:#CAD5F7;"|[https://www.bfmtv.com/politique/elections/presidentielle/sondage-bfmtv-presidentielle-2027-edouard-philippe-raphael-glucksmann-et-jean-luc-melenchon-donnes-au-coude-a-coude-derriere-marine-le-pen_AN-202610170298.html Elabe]
+| {{Opdrts|14|16|Oct|2026|year}}
+| 1,701
+|31%
+|style="background:#C1CCE1;" |'''69%'''
+|-
+| style="background:#fff89c;"|[https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_Octobre_2026_as_sent_16.10.2026.pdf YouGov]
+| {{Opdrts|12|15|Oct|2026|year}}
+| 1,094
+|32%
+|style="background:#C1CCE1;" |'''68%'''
+|-
+| style="background:#80fcd4;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf OpinionWay]
+| {{Opdrts|13|14|Oct|2026|year}}
+| 1,043
+|32%
+|style="background:#C1CCE1;" |'''68%'''
+|-
+| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/10/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-7-M6-RTL-12-octobre-2026.pdf Harris Interactive]
+| {{Opdrts|5|8|October|2026|year}}
+| 2,004
+|33%
+|style="background:#C1CCE1;" |'''67%'''
+|-
+| style="background:#FFCCFF;" |[https://www.odoxa.fr/sondage/melenchon-est-passe-devant-philippe-au-premier-tour-marine-le-pen-est-plus-que-jamais-la-grande-favorite-pour-2027-a-la-fois-au-premier-et-au-second-tour/ Odoxa]
+|{{Opdrts|24|7|Oct|2026|year}}
+|12,005
+|32%
+|style="background:#C1CCE1;" |'''68%'''
+|-
+| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/09/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-6-M6-RTL-28-septembre-2026.pdf Harris Interactive]
+| {{Opdrts|22|24|September|2026|year}}
+| 1,974
+|31%
+|style="background:#C1CCE1;" |'''69%'''
+|-
+| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/09/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-5-M6-RTL-14-septembre-2026.pdf Harris Interactive]
+| {{Opdrts|8|10|September|2026|year}}
+| 2,052
+|33%
+|style="background:#C1CCE1;" |'''67%'''
+|-
+| style="background:#FFCCCC;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf Ifop]
+| {{Opdrts|24|25|Aug|2026|year}}
+| 1,598
+|33%
+|style="background:#C1CCE1;" |'''67%'''
+|-
+| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/09/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-4-M6-RTL-Aout-2026.pdf Harris Interactive]
+| {{Opdrts|18|19|August|2026|year}}
+| 1,764
+|32%
+|style="background:#C1CCE1;" |'''68%'''
+|-
+| style="background:#d9fff6;" |[https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10246-pres-cluster17-le-grand-continent-31-aout.pdf Cluster17]
+| {{Opdrts|22|24|July|2026|year}}
+| 1,506
+|39%
+|style="background:#C1CCE1;" |'''61%'''
+|-
+| style="background:GreenYellow;"|[https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-marine-le-pen-progresse-dans-les-intentions-de-vote-apres-l-annonce-de-sa-candidature-7900653723 Harris Interactive]
+| {{Opdrts|7|8|July|2026|year}}
+| 1,582
+|33%
+|style="background:#C1CCE1;" |'''67%'''
+|-
+| style="background:#FFCCCC;" |[https://www.ifop.com/wp-content/uploads/2026/07/122649-resultats.pdf Ifop]
+| {{Opdrts|7|8|July|2026|year}}
+| 984
+|30%
+|style="background:#C1CCE1;" |'''70%'''
+|-
+| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/05/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-2-M6-RTL-Mai-2026.pdf Harris Interactive]
+| {{Opdrts|25|27|May|2026|year}}
+| 1,744
+|33%
+|style="background:#C1CCE1;" |'''67%'''
+|-
+| style="background:#d9fff6;" |[http://www.commission-des-sondages.fr/notices/files/notices/2024/avril/9753-pdt-ruffin-cluster-17-picardie-debout-21-avril-2024.pdf Cluster17]
+| 2–5 Apr 2024
+|1,686
+|35%
+| style="background:#C1CCE1;" |'''65%'''
+|-
+| rowspan="1" style="background:#FFCCCC;" |[https://www.ifop.com/wp-content/uploads/2024/02/120604-Resultats.pdf Ifop]
+| rowspan="1" {{Opdrts|31|1|Feb|2024|year}}
+| rowspan="1" |1,081
+| 36%
+| style="background:#C1CCE1;" |'''64%'''
 |}
 
 ===Philippe vs. Le Pen===
@@ -7464,6 +7828,83 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 | style="background:#C1CCE1;" |'''50%'''
 |}
 
+===Glucksmann vs. Le Pen===
+{| class="wikitable sortable" style="text-align:center;font-size:95%;line-height:14px;"
+|- 
+! rowspan="3" | Polling<br />firm
+! rowspan="3" |Fieldwork<br />date
+! rowspan="3" | Sample<br />size
+![[File:1720448398743 20240708 GLUCKSMANN Raphael FR 006.jpg|80x80px]]
+![[File:Marine Le Pen à Mormant-sur-Vernisson le 9 juin 2025 (cropped).jpg|80x80px]]
+|-
+!{{small|[[Raphaël Glucksmann|Glucksmann]]<br/>{{small|[[Place Publique|PP]]}}}}
+!{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
+|-
+! style="background:{{party color|Miscellaneous left}};" |
+! style="background:{{party color|National Rally (France)}};" |
+|-
+| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/11/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-9-M6-RTL-9-novembre-2026.pdf Harris Interactive]
+| {{Opdrts|3|5|November|2026|year}}
+| 2,101
+|40%
+|style="background:#C1CCE1;" |'''60%'''
+|-
+| style="background:#80fcd4;"|[https://www.opinion-way.com/wp-content/uploads/2026/10/OpinionWay-pour-CNEWS-Les-intentions-de-vote-a-lelection-presidentielle-2027-22-octobre-2026.pdf OpinionWay]
+| {{Opdrts|21|22|Oct|2026|year}}
+| 973
+|44%
+|style="background:#C1CCE1;" |'''56%'''
+|-
+| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/10/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-8-M6-RTL-23-octobre-2026-1.pdf Harris Interactive]
+| {{Opdrts|19|21|October|2026|year}}
+| 2,094
+|41%
+|style="background:#C1CCE1;" |'''59%'''
+|-
+| style="background:#FFCCCC;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf Ifop]
+| {{Opdrts|17|19|Oct|2026|year}}
+| 1,928
+|43%
+|style="background:#C1CCE1;" |'''57%'''
+|-
+| style="background:#CAD5F7;"|[https://www.bfmtv.com/politique/elections/presidentielle/sondage-bfmtv-presidentielle-2027-edouard-philippe-raphael-glucksmann-et-jean-luc-melenchon-donnes-au-coude-a-coude-derriere-marine-le-pen_AN-202610170298.html Elabe]
+| {{Opdrts|14|16|Oct|2026|year}}
+| 1,701
+|46.5%
+|style="background:#C1CCE1;" |'''53.5%'''
+|-
+| style="background:#fff89c;"|[https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_Octobre_2026_as_sent_16.10.2026.pdf YouGov]
+| {{Opdrts|12|15|Oct|2026|year}}
+| 1,094
+|45%
+|style="background:#C1CCE1;" |'''55%'''
+|-
+| style="background:#80fcd4;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf OpinionWay]
+| {{Opdrts|13|14|Oct|2026|year}}
+| 1,043
+|44%
+|style="background:#C1CCE1;" |'''56%'''
+|-
+|bgcolor=#CAD5F7| [https://elabe.fr/presidentielle-2027-aout/ Elabe]
+| {{Opdrts|26|28|Aug|2026|year}}
+| 1,501
+| 43%
+|bgcolor=C1CCE1| '''57%'''
+|-
+| style="background:#FFCCCC;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf Ifop]
+| {{Opdrts|24|25|Aug|2026|year}}
+| 1,598
+|45%
+|style="background:#C1CCE1;" |'''55%'''
+|-
+| style="background:#d9fff6;" |[https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10246-pres-cluster17-le-grand-continent-31-aout.pdf Cluster17]
+| {{Opdrts|22|24|July|2026|year}}
+| 1,506
+|44%
+|style="background:#C1CCE1;" |'''56%'''
+|-
+|}
+
 ===Attal vs. Le Pen===
 {| class="wikitable sortable" style="text-align:center;font-size:95%;line-height:14px;"
 |- 
@@ -7550,231 +7991,6 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 ||1,081
 |49%
 | style="background:#C1CCE1;" |'''51%'''
-|}
-
-===Glucksmann vs. Le Pen===
-{| class="wikitable sortable" style="text-align:center;font-size:95%;line-height:14px;"
-|- 
-! rowspan="3" | Polling<br />firm
-! rowspan="3" |Fieldwork<br />date
-! rowspan="3" | Sample<br />size
-![[File:1720448398743 20240708 GLUCKSMANN Raphael FR 006.jpg|80x80px]]
-![[File:Marine Le Pen à Mormant-sur-Vernisson le 9 juin 2025 (cropped).jpg|80x80px]]
-|-
-!{{small|[[Raphaël Glucksmann|Glucksmann]]<br/>{{small|[[Place Publique|PP]]}}}}
-!{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
-|-
-! style="background:{{party color|Place Publique}};" |
-! style="background:{{party color|National Rally (France)}};" |
-|-
-| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/11/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-9-M6-RTL-9-novembre-2026.pdf Harris Interactive]
-| {{Opdrts|3|5|November|2026|year}}
-| 2,101
-|40%
-|style="background:#C1CCE1;" |'''60%'''
-|-
-| style="background:#80fcd4;"|[https://www.opinion-way.com/wp-content/uploads/2026/10/OpinionWay-pour-CNEWS-Les-intentions-de-vote-a-lelection-presidentielle-2027-22-octobre-2026.pdf OpinionWay]
-| {{Opdrts|21|22|Oct|2026|year}}
-| 973
-|44%
-|style="background:#C1CCE1;" |'''56%'''
-|-
-| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/10/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-8-M6-RTL-23-octobre-2026-1.pdf Harris Interactive]
-| {{Opdrts|19|21|October|2026|year}}
-| 2,094
-|41%
-|style="background:#C1CCE1;" |'''59%'''
-|-
-| style="background:#FFCCCC;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf Ifop]
-| {{Opdrts|17|19|Oct|2026|year}}
-| 1,928
-|43%
-|style="background:#C1CCE1;" |'''57%'''
-|-
-| style="background:#CAD5F7;"|[https://www.bfmtv.com/politique/elections/presidentielle/sondage-bfmtv-presidentielle-2027-edouard-philippe-raphael-glucksmann-et-jean-luc-melenchon-donnes-au-coude-a-coude-derriere-marine-le-pen_AN-202610170298.html Elabe]
-| {{Opdrts|14|16|Oct|2026|year}}
-| 1,701
-|46.5%
-|style="background:#C1CCE1;" |'''53.5%'''
-|-
-| style="background:#fff89c;"|[https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_Octobre_2026_as_sent_16.10.2026.pdf YouGov]
-| {{Opdrts|12|15|Oct|2026|year}}
-| 1,094
-|45%
-|style="background:#C1CCE1;" |'''55%'''
-|-
-| style="background:#80fcd4;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf OpinionWay]
-| {{Opdrts|13|14|Oct|2026|year}}
-| 1,043
-|44%
-|style="background:#C1CCE1;" |'''56%'''
-|-
-|bgcolor=#CAD5F7| [https://elabe.fr/presidentielle-2027-aout/ Elabe]
-| {{Opdrts|26|28|Aug|2026|year}}
-| 1,501
-| 43%
-|bgcolor=C1CCE1| '''57%'''
-|-
-| style="background:#FFCCCC;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf Ifop]
-| {{Opdrts|24|25|Aug|2026|year}}
-| 1,598
-|45%
-|style="background:#C1CCE1;" |'''55%'''
-|-
-| style="background:#d9fff6;" |[https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10246-pres-cluster17-le-grand-continent-31-aout.pdf Cluster17]
-| {{Opdrts|22|24|July|2026|year}}
-| 1,506
-|44%
-|style="background:#C1CCE1;" |'''56%'''
-|-
-|}
-
-=== Mélenchon vs. Le Pen ===
-{| class="wikitable sortable" style="text-align:center;font-size:95%;line-height:14px;"
-|- 
-! rowspan="3" | Polling<br />firm
-! rowspan="3" |Fieldwork<br />date
-! rowspan="3" | Sample<br />size
-![[File:Mélenchon 2027 - 55262255527 (cropped 3-4) (cropped).png|80x80px]]
-![[File:Marine Le Pen à Mormant-sur-Vernisson le 9 juin 2025 (cropped).jpg|80x80px]]
-|-
-! style="background:{{party color|La France Insoumise}};" |
-! style="background:{{party color|National Rally (France)}};" |
-|-
-!{{small|[[Jean-Luc Mélenchon|Mélenchon]]<br/>{{small|[[La France Insoumise|LFI]]}}}}
-!{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
-|-
-| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf Harris Interactive]
-| {{Opdrts|2|3|December|2026|year}}
-| 2,103
-|31%
-|style="background:#C1CCE1;" |'''69%'''
-|-
-| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/11/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-10-M6-RTL-LExpress-23-novembre-2026.pdf Harris Interactive]
-| {{Opdrts|18|19|November|2026|year}}
-| 2,088
-|35%
-|style="background:#C1CCE1;" |'''65%'''
-|-
-|style="background:#fff89c;"|[https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-sur-la-presidentielle-2027-edouard-philippe-atteint-la-cote-d-alerte_360406.html YouGov]
-| {{Opdrts|12|17|Nov|2026|year}}
-| 952
-|37%
-|style="background:#C1CCE1;" |'''63%'''
-|-
-| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/11/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-9-M6-RTL-9-novembre-2026.pdf Harris Interactive]
-| {{Opdrts|3|5|November|2026|year}}
-| 2,101
-|32%
-|style="background:#C1CCE1;" |'''68%'''
-|-
-| style="background:#80fcd4;"|[https://www.opinion-way.com/wp-content/uploads/2026/10/OpinionWay-pour-CNEWS-Les-intentions-de-vote-a-lelection-presidentielle-2027-22-octobre-2026.pdf OpinionWay]
-| {{Opdrts|21|22|Oct|2026|year}}
-| 973
-|31%
-|style="background:#C1CCE1;" |'''69%'''
-|-
-| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/10/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-8-M6-RTL-23-octobre-2026-1.pdf Harris Interactive]
-| {{Opdrts|19|21|October|2026|year}}
-| 2,094
-|30%
-|style="background:#C1CCE1;" |'''70%'''
-|-
-| style="background:#FFCCCC;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf Ifop]
-| {{Opdrts|17|19|Oct|2026|year}}
-| 1,928
-|32%
-|style="background:#C1CCE1;" |'''68%'''
-|-
-| style="background:#CAD5F7;"|[https://www.bfmtv.com/politique/elections/presidentielle/sondage-bfmtv-presidentielle-2027-edouard-philippe-raphael-glucksmann-et-jean-luc-melenchon-donnes-au-coude-a-coude-derriere-marine-le-pen_AN-202610170298.html Elabe]
-| {{Opdrts|14|16|Oct|2026|year}}
-| 1,701
-|31%
-|style="background:#C1CCE1;" |'''69%'''
-|-
-| style="background:#fff89c;"|[https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_Octobre_2026_as_sent_16.10.2026.pdf YouGov]
-| {{Opdrts|12|15|Oct|2026|year}}
-| 1,094
-|32%
-|style="background:#C1CCE1;" |'''68%'''
-|-
-| style="background:#80fcd4;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf OpinionWay]
-| {{Opdrts|13|14|Oct|2026|year}}
-| 1,043
-|32%
-|style="background:#C1CCE1;" |'''68%'''
-|-
-| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/10/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-7-M6-RTL-12-octobre-2026.pdf Harris Interactive]
-| {{Opdrts|5|8|October|2026|year}}
-| 2,004
-|33%
-|style="background:#C1CCE1;" |'''67%'''
-|-
-| style="background:#FFCCFF;" |[https://www.odoxa.fr/sondage/melenchon-est-passe-devant-philippe-au-premier-tour-marine-le-pen-est-plus-que-jamais-la-grande-favorite-pour-2027-a-la-fois-au-premier-et-au-second-tour/ Odoxa]
-|{{Opdrts|24|7|Oct|2026|year}}
-|12,005
-|32%
-|style="background:#C1CCE1;" |'''68%'''
-|-
-| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/09/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-6-M6-RTL-28-septembre-2026.pdf Harris Interactive]
-| {{Opdrts|22|24|September|2026|year}}
-| 1,974
-|31%
-|style="background:#C1CCE1;" |'''69%'''
-|-
-| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/09/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-5-M6-RTL-14-septembre-2026.pdf Harris Interactive]
-| {{Opdrts|8|10|September|2026|year}}
-| 2,052
-|33%
-|style="background:#C1CCE1;" |'''67%'''
-|-
-| style="background:#FFCCCC;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf Ifop]
-| {{Opdrts|24|25|Aug|2026|year}}
-| 1,598
-|33%
-|style="background:#C1CCE1;" |'''67%'''
-|-
-| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/09/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-4-M6-RTL-Aout-2026.pdf Harris Interactive]
-| {{Opdrts|18|19|August|2026|year}}
-| 1,764
-|32%
-|style="background:#C1CCE1;" |'''68%'''
-|-
-| style="background:#d9fff6;" |[https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10246-pres-cluster17-le-grand-continent-31-aout.pdf Cluster17]
-| {{Opdrts|22|24|July|2026|year}}
-| 1,506
-|39%
-|style="background:#C1CCE1;" |'''61%'''
-|-
-| style="background:GreenYellow;"|[https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-marine-le-pen-progresse-dans-les-intentions-de-vote-apres-l-annonce-de-sa-candidature-7900653723 Harris Interactive]
-| {{Opdrts|7|8|July|2026|year}}
-| 1,582
-|33%
-|style="background:#C1CCE1;" |'''67%'''
-|-
-| style="background:#FFCCCC;" |[https://www.ifop.com/wp-content/uploads/2026/07/122649-resultats.pdf Ifop]
-| {{Opdrts|7|8|July|2026|year}}
-| 984
-|30%
-|style="background:#C1CCE1;" |'''70%'''
-|-
-| style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/05/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-2-M6-RTL-Mai-2026.pdf Harris Interactive]
-| {{Opdrts|25|27|May|2026|year}}
-| 1,744
-|33%
-|style="background:#C1CCE1;" |'''67%'''
-|-
-| style="background:#d9fff6;" |[http://www.commission-des-sondages.fr/notices/files/notices/2024/avril/9753-pdt-ruffin-cluster-17-picardie-debout-21-avril-2024.pdf Cluster17]
-| 2–5 Apr 2024
-|1,686
-|35%
-| style="background:#C1CCE1;" |'''65%'''
-|-
-| rowspan="1" style="background:#FFCCCC;" |[https://www.ifop.com/wp-content/uploads/2024/02/120604-Resultats.pdf Ifop]
-| rowspan="1" {{Opdrts|31|1|Feb|2024|year}}
-| rowspan="1" |1,081
-| 36%
-| style="background:#C1CCE1;" |'''64%'''
 |}
 
 === Hollande vs. Le Pen ===
@@ -7939,7 +8155,7 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 !{{small|[[Raphaël Glucksmann|Glucksmann]]<br/>{{small|[[Place Publique|PP]]}}}}
 !{{small|[[Jordan Bardella|Bardella]]<br/>{{small|[[National Rally|RN]]}}}}
 |-
-! style="background:{{party color|Place Publique}};" |
+! style="background:{{party color|Miscellaneous left}};" |
 ! style="background:{{party color|National Rally (France)}};" |
 |-
 | style="background:#CAD5F7;"|[https://elabe.fr/fichier-pdf/12955-20260328_elabe_bfmtv_la-tribune-dimanche_election-presidentielle-2027/ Elabe]
