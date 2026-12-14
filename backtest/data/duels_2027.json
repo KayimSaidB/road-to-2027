@@ -919,6 +919,21 @@
 ]
 }
 ],
+"Ruffin vs. Le Pen": [
+{
+"firm": "Cluster17",
+"url": "http://www.commission-des-sondages.fr/notices/files/notices/2024/avril/9753-pdt-ruffin-cluster-17-picardie-debout-21-avril-2024.pdf",
+"start": null,
+"date": "2024-04-05",
+"sample": 1686,
+"scenarios": [
+{
+"François Ruffin": 50.0,
+"Marine Le Pen": 50.0
+}
+]
+}
+],
 "Hollande vs. Le Pen": [
 {
 "firm": "Ifop",
