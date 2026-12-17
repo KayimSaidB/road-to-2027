@@ -54,6 +54,109 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! style="background:{{party color|Popular Republican Union (2007)}};" |
 ! style="background:{{party color|Reconquête (political party)}};"|
 |-
+| rowspan="4" style="background:#FFCCCC;"|[https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance Ifop]
+| rowspan="4" {{Opdrts|14|16|Dec|2026|year}}
+| rowspan="4"|1,605
+| rowspan="4"|33%
+|0.5%
+| style="background:#E6D8F3;" | '''19%'''
+|2%
+|1%
+| –
+| –
+|11.5%
+|3%
+|1%
+|1.5%
+|6%
+|17%
+|2.5%
+|1%
+| style="background:#C1CCE1;" | '''31.5%'''
+| –
+| –
+|2.5%
+|-
+|0%
+| style="background:#E6D8F3;" | '''20%'''
+|2.5%
+| –
+| –
+| –
+|12%
+| –
+| –
+|2%
+|8%
+|18.5%
+| –
+|1%
+| style="background:#C1CCE1;" | '''33%'''
+| –
+| –
+|3%
+|-
+|0.5%
+| style="background:#E6D8F3;" | '''21.5%'''
+|3%
+| –
+| –
+| –
+|15.5%
+| –
+| –
+| –
+|16.5%
+| –
+| –
+|2.5%
+| style="background:#C1CCE1;" | '''35.5%'''
+| –
+| –
+|5%
+|-
+|0%
+|21.5%
+|3%
+| –
+| –
+| –
+|15%
+| –
+| –
+| –
+| –
+| style="background:#DFF2FF;"| '''23%'''
+| –
+|2%
+| style="background:#C1CCE1;" | '''33%'''
+| –
+| –
+|2.5%
+|-
+| rowspan="1" style="background:#80fcd4;" |[https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la Opinionway]
+| rowspan="1" {{Opdrts|14|15|Dec|2026|year}}
+| rowspan="1"|1,032
+| rowspan="1"|
+|<1%
+| style="background:#E6D8F3;" | '''19%'''
+|1%
+| –
+| –
+| –
+|12%
+|2%
+|1%
+|2%
+|7%
+|18%
+|3%
+|1%
+| style="background:#C1CCE1;" | '''32%'''
+| –
+| –
+|2%
+|-
 |
 | 13 Dec 2026
 | colspan="21" |[[Marine Tondelier]] withdraws from the race and endorses Mélenchon.
@@ -2871,7 +2974,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! {{vert header|mw=35px|stp=1|[[Bruno Retailleau]]}}
 ! {{vert header|mw=35px|stp=1|[[Nicolas Dupont-Aignan]]}}
 ! {{vert header|mw=35px|stp=1|[[Marine Le Pen]]}}
-! {{vert header|mw=35px|stp=1|[[Sarah Knafo]]}}
 ! {{vert header|mw=35px|stp=1|[[Éric Zemmour]]}}
 |-
 ! style="background:{{party color|Lutte Ouvrière}};"|
@@ -2895,7 +2997,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! style="background:{{party color|The Republicans (France)}};"|
 ! style="background:{{party color|Debout la France}};" |
 ! style="background:{{party color|National Rally (France)}};"|
-! style="background:{{party color|Reconquête (political party)}};"|
 ! style="background:{{party color|Reconquête (political party)}};"|
 |-
 | rowspan=10 style="background:#FFCCCC;" |[https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf Ifop]
@@ -2922,7 +3023,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |1%
 | style="background:#C1CCE1;" |'''32%'''
-|–
 |4%
 |-
 |0.5%
@@ -2946,7 +3046,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |1.5%
 | style="background:#C1CCE1;" |'''33%'''
-|–
 |3.5%
 |-
 |1%
@@ -2970,7 +3069,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10%
 |2%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |3.5%
 |-
 |1%
@@ -2994,7 +3092,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |11%
 |1%
 | style="background:#C1CCE1;" |'''36%'''
-|–
 |4.5%
 |-
 |1%
@@ -3018,7 +3115,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |1.5%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |4%
 |-
 |0.5%
@@ -3042,7 +3138,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |1.5%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |4%
 |-
 |1%
@@ -3066,7 +3161,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |1%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |3%
 |-
 |1%
@@ -3090,7 +3184,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |9%
 |1.5%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |3%
 |-
 |0.5%
@@ -3114,7 +3207,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |1%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |4%
 |-
 |0.5%
@@ -3138,7 +3230,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |5%
 |1%
 | style="background:#C1CCE1;" |'''31%'''
-|–
 |4%
 |-
 | rowspan="5" style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/09/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-6-M6-RTL-28-septembre-2026.pdf Harris Interactive]
@@ -3165,7 +3256,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |2%
 | style="background:#C1CCE1;" |'''35%'''
-| –
 |5%
 |-
 |1%
@@ -3189,7 +3279,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |2%
 | style="background:#C1CCE1;" |'''35%'''
-| –
 |5%
 |-
 |1%
@@ -3213,7 +3302,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10%
 |2%
 | style="background:#C1CCE1;" |'''36%'''
-| –
 |6%
 |-
 |1%
@@ -3237,7 +3325,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |9%
 |2%
 | style="background:#C1CCE1;" |'''35%'''
-| –
 |5%
 |-
 |1%
@@ -3261,7 +3348,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10%
 |2%
 | style="background:#C1CCE1;" |'''36%'''
-| –
 |5%
 |-
 | rowspan="6" style="background:#fff89c;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf YouGov]
@@ -3288,7 +3374,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |2%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |6%
 |-
 |1%
@@ -3312,7 +3397,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |2%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |6%
 |-
 |1%
@@ -3336,7 +3420,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10%
 |2%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |5%
 |-
 |1%
@@ -3360,7 +3443,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |2%
 | style="background:#C1CCE1;" |'''37%'''
-|–
 |5%
 |-
 |1%
@@ -3384,7 +3466,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |2%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |6%
 |-
 |1%
@@ -3408,7 +3489,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |2%
 | style="background:#C1CCE1;" |'''33%'''
-|–
 |5%
 |-
 |
@@ -3443,7 +3523,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7.5%
 |3%
 | style="background:#C1CCE1;" |'''31%'''
-|–
 |3.5%
 |-
 |0.5%
@@ -3467,7 +3546,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |9.5%
 |3%
 | style="background:#C1CCE1;" |'''31.5%'''
-|–
 |3.5%
 |-
 |1%
@@ -3491,7 +3569,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7.5%
 |4%
 | style="background:#C1CCE1;" |'''30%'''
-|–
 |–
 |-
 | rowspan="3" style="background:#80fcd4;" ;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf OpinionWay]
@@ -3518,7 +3595,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |2%
 | style="background:#C1CCE1;" |'''32%'''
-|–
 |2%
 |-
 |1%
@@ -3542,7 +3618,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |3%
 | style="background:#C1CCE1;" |'''33%'''
-|–
 |2%
 |-
 |<1%
@@ -3566,7 +3641,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |2%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |2%
 |-
 | rowspan="5" style="background:GreenYellow;"|[https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-marine-le-pen-en-leger-recul-pour-la-premiere-fois-jean-luc-melenchon-se-stabilise-aux-portes-du-second-tour-7900671878 Harris Interactive]
@@ -3593,7 +3667,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |2%
 | style="background:#C1CCE1;" |'''33%'''
-|–
 |5%
 |-
 |1%
@@ -3617,7 +3690,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |3%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |5%
 |-
 |1%
@@ -3641,7 +3713,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |9%
 |2%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |5%
 |-
 |1%
@@ -3665,7 +3736,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |9%
 |2%
 | style="background:#C1CCE1;" |'''33%'''
-|–
 |5%
 |-
 |1%
@@ -3689,7 +3759,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10%
 |2%
 | style="background:#C1CCE1;" |'''36%'''
-|–
 |5%
 |-
 | rowspan="3" style="background:#80fcd4;" ;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf OpinionWay]
@@ -3716,7 +3785,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |2%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |4%
 |-
 |1%
@@ -3740,7 +3808,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |12%
 |2%
 | style="background:#C1CCE1;" |'''33%'''
-|–
 |4%
 |-
 |1%
@@ -3764,7 +3831,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10%
 |3%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |4%
 |-
 | rowspan="6" style="background:#04FBF4;" |[https://www.ipsos.com/fr-fr/presidentielle-2027-le-point-7-mois-du-scrutin Ipsos]
@@ -3791,7 +3857,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |2%
 | style="background:#C1CCE1;" |'''33%'''
-|–
 |4%
 |-
 |0.5%
@@ -3815,7 +3880,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |2%
 | style="background:#C1CCE1;" |'''33.5%'''
-|–
 |4%
 |-
 |0.5%
@@ -3839,7 +3903,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10%
 |2%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |4.5%
 |-
 |0.5%
@@ -3863,7 +3926,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |2%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |4%
 |-
 |0.5%
@@ -3887,7 +3949,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7.5%
 |2%
 | style="background:#C1CCE1;" |'''34.5%'''
-|–
 |4%
 |-
 |0.5%
@@ -3911,7 +3972,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10.5%
 |2.5%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |4.5%
 |-
 |
@@ -3942,7 +4002,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |11%
 |–
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |3%
 |-
 |1%
@@ -3966,7 +4025,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |–
 | style="background:#C1CCE1;" |'''33%'''
-|–
 |3%
 |-
 |1%
@@ -3990,7 +4048,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 | –
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |3%
 |-
 | rowspan="6" style="background:#04FBF4;" |[https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf Ipsos]
@@ -4017,7 +4074,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |6%
 |2%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |3%
 |-
 |0.5%
@@ -4041,7 +4097,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7.5%
 |2%
 | style="background:#C1CCE1;" |'''34.5%'''
-|–
 |3%
 |-
 |0.5%
@@ -4065,7 +4120,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |9.5%
 |2.5%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |3%
 |-
 |1%
@@ -4089,7 +4143,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |6%
 |2%
 | style="background:#C1CCE1;" |'''34.5%'''
-|–
 |3%
 |-
 |1%
@@ -4113,7 +4166,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7.5%
 |2%
 | style="background:#C1CCE1;" |'''34.5%'''
-|–
 |3%
 |-
 |1%
@@ -4137,7 +4189,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10%
 |2.5%
 | style="background:#C1CCE1;" |'''36%'''
-|–
 |3.5%
 |-
 | rowspan="3"style="background:#d9fff6;"|[https://www.lepoint.fr/politique/jean-luc-melenchon-aux-portes-du-second-tour-selon-un-sondage-cluster-17-pour-le-point-37HISKBJDRBZZFYP2EYB7PDIXA/ Cluster17]
@@ -4164,7 +4215,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7.5%
 |3%
 | style="background:#C1CCE1;" |'''30%'''
-|–
 |3.5%
 |-
 |1%
@@ -4188,7 +4238,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |9%
 |3%
 | style="background:#C1CCE1;" |'''31.5%'''
-|–
 |4%
 |-
 |1%
@@ -4212,7 +4261,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |6.5%
 |2%
 | style="background:#C1CCE1;" |'''29%'''
-|–
 |3%
 |-
 |}
@@ -7633,6 +7681,12 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 |-
 ! style="background:{{party color|Miscellaneous right}};"|
 ! style="background:{{party color|National Rally (France)}};" |
+|-
+| style="background:#80fcd4;" |[https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la OpinionWay]
+| {{Opdrts|14|15|December|2026|year}}
+| 1,032
+| style="background:#C9E0F0;"| '''51%'''
+|49%
 |-
 | style="background:#FFCCFF;" |[https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf Odoxa]
 | {{Opdrts|2|3|December|2026|year}}

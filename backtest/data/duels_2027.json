@@ -1,6 +1,19 @@
 {
 "Lisnard vs. Le Pen": [
 {
+"firm": "OpinionWay",
+"url": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la",
+"start": "2026-12-14",
+"date": "2026-12-15",
+"sample": 1032,
+"scenarios": [
+{
+"David Lisnard": 51.0,
+"Marine Le Pen": 49.0
+}
+]
+},
+{
 "firm": "Odoxa",
 "url": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf",
 "start": "2026-12-02",
