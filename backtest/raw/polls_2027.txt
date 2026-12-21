@@ -8,6 +8,52 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 [[Image:Sondages_Présidentielle_2027_France.svg|600px|thumb|center|[[Local regression]] of polls conducted between the [[2022 French presidential election|2022]] and [[2027 French presidential election|2027]] presidential election.]]
 [[Image:Opinion_polls_France_2027_by_candidate.svg|600px|thumb|center|[[Local regression]] of polls conducted since September 2024.]]
 
+=== January 2027 ===
+
+{| class="wikitable sortable" style="text-align:center;font-size:95%;line-height:14px;"
+|- 
+! rowspan="2"| Polling<br />firm
+! rowspan="2"| Fieldwork<br />date
+! rowspan="2"| Sample<br />size
+! rowspan="2"| {{abbr|Abs.|Abstention}}
+! {{vert header|mw=35px|stp=1|[[Nathalie Arthaud]]}}
+! {{vert header|mw=35px|stp=1|[[Jean-Luc Mélenchon]]}}
+! {{vert header|mw=35px|stp=1|[[Fabien Roussel]]}}
+! {{vert header|mw=35px|stp=1|[[Natacha Polony]]}}
+! {{vert header|mw=35px|stp=1|[[Raphaël Glucksmann]]}}
+! {{vert header|mw=35px|stp=1|[[Gabriel Attal]]}}
+! {{vert header|mw=35px|stp=1|[[Teddy Riner]]}}
+! {{vert header|mw=35px|stp=1|[[Dominique de Villepin]]}}
+! {{vert header|mw=35px|stp=1|[[Xavier Bertrand]]}}
+! {{vert header|mw=35px|stp=1|[[Édouard Philippe]]}}
+! {{vert header|mw=35px|stp=1|[[David Lisnard]]}}
+! {{vert header|mw=35px|stp=1|[[Bruno Retailleau]]}}
+! {{vert header|mw=35px|stp=1|[[Nicolas Dupont-Aignan]]}}
+! {{vert header|mw=35px|stp=1|[[Marine Le Pen]]}}
+! {{vert header|mw=35px|stp=1|[[Florian Philippot]]}}
+! {{vert header|mw=35px|stp=1|[[François Asselineau]]}}
+! {{vert header|mw=35px|stp=1|[[Éric Zemmour]]}}
+|-
+! style="background:{{party color|Lutte Ouvrière}};"|
+! style="background:{{party color|La France Insoumise}};"|
+! style="background:{{party color|French Communist Party}};"|
+! style="background:{{party color|Picardie debout}};"|
+! style="background:{{party color|Miscellaneous left}};" |
+! style="background:{{party color|Together (coalition)}};"|
+! style="background:{{party color|Independent}};"|
+! style="background:{{party color|United Republic}};" |
+! style="background:{{party color|Union for French Democracy}};"|
+! style="background:{{party color|Horizons (political party)}};"|
+! style="background:{{party color|Miscellaneous right}};"|
+! style="background:{{party color|The Republicans (France)}};"|
+! style="background:{{party color|Debout la France}};" |
+! style="background:{{party color|National Rally (France)}};"|
+! style="background:{{party color|The Patriots (France)}};" |
+! style="background:{{party color|Popular Republican Union (2007)}};" |
+! style="background:{{party color|Reconquête (political party)}};"|
+|-
+|}
+
 === December 2026 ===
 
 {| class="wikitable sortable" style="text-align:center;font-size:95%;line-height:14px;"
@@ -54,11 +100,297 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! style="background:{{party color|Popular Republican Union (2007)}};" |
 ! style="background:{{party color|Reconquête (political party)}};"|
 |-
+| rowspan="3" style="background:GreenYellow;"|[https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381 Harris Interactive]
+| rowspan="3" {{Opdrts|15|17|Dec|2026|year}}
+| rowspan="3"|2,059
+| rowspan="3"|
+|1%
+| style="background:#E6D8F3;" | '''19%'''
+|1%
+| –
+| –
+| –
+|10%
+|5%
+|1%
+|2%
+|6%
+|17%
+|3%
+|1%
+| style="background:#C1CCE1;" | '''31%'''
+| –
+| –
+|3%
+|-
+|1%
+| style="background:#E6D8F3;" | '''19%'''
+|2%
+| –
+| –
+| –
+|10%
+| –
+|1%
+|2%
+|8%
+|18%
+|3%
+|1%
+| style="background:#C1CCE1;" | '''31%'''
+| –
+| –
+|4%
+|-
+|1%
+| style="background:#E6D8F3;" | '''18%'''
+|2%
+| –
+| –
+| –
+|11%
+|6%
+|1%
+|2%
+| –
+| style="background:#DFE8FF;"| '''18%'''
+|4%
+|1%
+| style="background:#C1CCE1;" | '''32%'''
+| –
+| –
+|4%
+|-
+| rowspan="4" style="background:#FFCCCC;"|[https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance Ifop]
+| rowspan="4" {{Opdrts|14|16|Dec|2026|year}}
+| rowspan="4"|1,605
+| rowspan="4"|33%
+|0.5%
+| style="background:#E6D8F3;" | '''19%'''
+|2%
+|1%
+| –
+| –
+|11.5%
+|3%
+|1%
+|1.5%
+|6%
+|17%
+|2.5%
+|1%
+| style="background:#C1CCE1;" | '''31.5%'''
+| –
+| –
+|2.5%
+|-
+|0%
+| style="background:#E6D8F3;" | '''20%'''
+|2.5%
+| –
+| –
+| –
+|12%
+| –
+| –
+|2%
+|8%
+|18.5%
+| –
+|1%
+| style="background:#C1CCE1;" | '''33%'''
+| –
+| –
+|3%
+|-
+|0.5%
+| style="background:#E6D8F3;" | '''21.5%'''
+|3%
+| –
+| –
+| –
+|15.5%
+| –
+| –
+| –
+|16.5%
+| –
+| –
+|2.5%
+| style="background:#C1CCE1;" | '''35.5%'''
+| –
+| –
+|5%
+|-
+|0%
+|21.5%
+|3%
+| –
+| –
+| –
+|15%
+| –
+| –
+| –
+| –
+| style="background:#DFE8FF;"| '''23%'''
+| –
+|2%
+| style="background:#C1CCE1;" | '''33%'''
+| –
+| –
+|2.5%
+|-
+| rowspan="1" style="background:#80fcd4;" |[https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la Opinionway]
+| rowspan="1" {{Opdrts|14|15|Dec|2026|year}}
+| rowspan="1"|1,032
+| rowspan="1"|
+|<1%
+| style="background:#E6D8F3;" | '''19%'''
+|1%
+| –
+| –
+| –
+|12%
+|2%
+|1%
+|2%
+|7%
+|18%
+|3%
+|1%
+| style="background:#C1CCE1;" | '''32%'''
+| –
+| –
+|2%
+|-
+| rowspan="6" style="background:#fff89c;" |[https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html Yougov]
+| rowspan="6" {{Opdrts|9|15|Dec|2026|year}}
+| rowspan="6"|1,045
+| rowspan="6"|
+|1%
+|13%
+|2%
+|1%
+|2%
+| –
+|12%
+|3%
+|1%
+|2%
+|6%
+| style="background:#DFE8FF;" | '''14%'''
+|4%
+|2%
+| style="background:#C1CCE1;" | '''32%'''
+| –
+| –
+|4%
+|-
+|2%
+|14%
+|3%
+| –
+|2%
+| –
+|12%
+| –
+| –
+|4%
+|7%
+| style="background:#DFE8FF;" | '''17%'''
+| –
+|2%
+| style="background:#C1CCE1;" | '''33%'''
+| –
+| –
+|4%
+|-
+|1%
+|16%
+|3%
+| –
+| –
+| –
+|14%
+| –
+| –
+|5%
+| –
+| style="background:#DFE8FF;"| '''20%'''
+| –
+|3%
+| style="background:#C1CCE1;" | '''35%'''
+| –
+| –
+|4%
+|-
+|2%
+| style="background:#E6D8F3;" | '''16%'''
+|3%
+| –
+| –
+| –
+|15%
+| –
+| –
+|5%
+|12%
+| –
+| –
+|4%
+| style="background:#C1CCE1;" | '''39%'''
+| –
+| –
+|5%
+|-
+|1%
+|15%
+|3%
+| –
+|3%
+| –
+|12%
+|5%
+| –
+|3%
+| –
+| style="background:#DFE8FF;"| '''18%'''
+| –
+|2%
+| style="background:#C1CCE1;" | '''34%'''
+| –
+| –
+|4%
+|-
+|2%
+| style="background:#E6D8F3;" | '''15%'''
+|3%
+| –
+|2%
+| –
+|12%
+|4%
+| –
+|2%
+|5%
+| style="background:#DFE8FF;"| '''15%'''
+|4%
+|3%
+| style="background:#C1CCE1;" | '''31%'''
+| –
+| –
+|3%
+|-
+|
+| 14 Dec 2026
+| colspan="21" |[[Gabriel Attal]] confirms that the primary of the 4 candidates of the centre and centre-right won't happen, and they will maintain their candidacies.
+|-
 |
 | 13 Dec 2026
 | colspan="21" |[[Marine Tondelier]] withdraws from the race and endorses Mélenchon.
 |-
-| rowspan="5" style="background:#CAD5F7;"|[https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/ Elabe]
+| rowspan="5" style="background:#CAD5F7;" |[https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/ Elabe]
 | rowspan="5" {{Opdrts|10|11|Dec|2026|year}}
 | rowspan="5"|1,420
 | rowspan="5"|28%
@@ -130,7 +462,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 | –
 | –
 | –
-| style="background:#DFF2FF;"| '''21%'''
+| style="background:#DFE8FF;"| '''21%'''
 | –
 |3.5%
 | style="background:#C1CCE1;" | '''33%'''
@@ -210,7 +542,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |1%
 |2%
 |8%
-| style="background:#DFF2FF;"| '''18%'''
+| style="background:#DFE8FF;"| '''18%'''
 | –
 |1%
 | style="background:#C1CCE1;" | '''35%'''
@@ -271,7 +603,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 | –
 |3%
 |9%
-| style="background:#DFF2FF;"| '''19%'''
+| style="background:#DFE8FF;"| '''19%'''
 | –
 |1%
 | style="background:#C1CCE1;" | '''32%'''
@@ -309,7 +641,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 | –
 | –
 | –
-| style="background:#DFF2FF;"| '''23%'''
+| style="background:#DFE8FF;"| '''23%'''
 | –
 |2%
 | style="background:#C1CCE1;" | '''32%'''
@@ -435,7 +767,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |1%
 |2%
 |8%
-| style="background:#DFF2FF;"| '''18%'''
+| style="background:#DFE8FF;"| '''18%'''
 |3%
 |1%
 | style="background:#C1CCE1;" | '''32%'''
@@ -788,7 +1120,7 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 | –
 | –
 | –
-| style="background:#DFF2FF;"| '''22%'''
+| style="background:#DFE8FF;"| '''22%'''
 | –
 |2.5%
 | style="background:#C1CCE1;" | '''34%'''
@@ -2871,7 +3203,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! {{vert header|mw=35px|stp=1|[[Bruno Retailleau]]}}
 ! {{vert header|mw=35px|stp=1|[[Nicolas Dupont-Aignan]]}}
 ! {{vert header|mw=35px|stp=1|[[Marine Le Pen]]}}
-! {{vert header|mw=35px|stp=1|[[Sarah Knafo]]}}
 ! {{vert header|mw=35px|stp=1|[[Éric Zemmour]]}}
 |-
 ! style="background:{{party color|Lutte Ouvrière}};"|
@@ -2895,7 +3226,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 ! style="background:{{party color|The Republicans (France)}};"|
 ! style="background:{{party color|Debout la France}};" |
 ! style="background:{{party color|National Rally (France)}};"|
-! style="background:{{party color|Reconquête (political party)}};"|
 ! style="background:{{party color|Reconquête (political party)}};"|
 |-
 | rowspan=10 style="background:#FFCCCC;" |[https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf Ifop]
@@ -2922,7 +3252,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |1%
 | style="background:#C1CCE1;" |'''32%'''
-|–
 |4%
 |-
 |0.5%
@@ -2946,7 +3275,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |1.5%
 | style="background:#C1CCE1;" |'''33%'''
-|–
 |3.5%
 |-
 |1%
@@ -2970,7 +3298,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10%
 |2%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |3.5%
 |-
 |1%
@@ -2994,7 +3321,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |11%
 |1%
 | style="background:#C1CCE1;" |'''36%'''
-|–
 |4.5%
 |-
 |1%
@@ -3018,7 +3344,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |1.5%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |4%
 |-
 |0.5%
@@ -3042,7 +3367,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |1.5%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |4%
 |-
 |1%
@@ -3066,7 +3390,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |1%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |3%
 |-
 |1%
@@ -3090,7 +3413,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |9%
 |1.5%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |3%
 |-
 |0.5%
@@ -3114,7 +3436,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |1%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |4%
 |-
 |0.5%
@@ -3138,7 +3459,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |5%
 |1%
 | style="background:#C1CCE1;" |'''31%'''
-|–
 |4%
 |-
 | rowspan="5" style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/09/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-6-M6-RTL-28-septembre-2026.pdf Harris Interactive]
@@ -3165,7 +3485,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |2%
 | style="background:#C1CCE1;" |'''35%'''
-| –
 |5%
 |-
 |1%
@@ -3189,7 +3508,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |2%
 | style="background:#C1CCE1;" |'''35%'''
-| –
 |5%
 |-
 |1%
@@ -3213,7 +3531,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10%
 |2%
 | style="background:#C1CCE1;" |'''36%'''
-| –
 |6%
 |-
 |1%
@@ -3237,7 +3554,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |9%
 |2%
 | style="background:#C1CCE1;" |'''35%'''
-| –
 |5%
 |-
 |1%
@@ -3261,7 +3577,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10%
 |2%
 | style="background:#C1CCE1;" |'''36%'''
-| –
 |5%
 |-
 | rowspan="6" style="background:#fff89c;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf YouGov]
@@ -3288,7 +3603,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |2%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |6%
 |-
 |1%
@@ -3312,7 +3626,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |2%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |6%
 |-
 |1%
@@ -3336,7 +3649,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10%
 |2%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |5%
 |-
 |1%
@@ -3360,7 +3672,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |2%
 | style="background:#C1CCE1;" |'''37%'''
-|–
 |5%
 |-
 |1%
@@ -3384,7 +3695,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |2%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |6%
 |-
 |1%
@@ -3408,7 +3718,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |2%
 | style="background:#C1CCE1;" |'''33%'''
-|–
 |5%
 |-
 |
@@ -3443,7 +3752,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7.5%
 |3%
 | style="background:#C1CCE1;" |'''31%'''
-|–
 |3.5%
 |-
 |0.5%
@@ -3467,7 +3775,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |9.5%
 |3%
 | style="background:#C1CCE1;" |'''31.5%'''
-|–
 |3.5%
 |-
 |1%
@@ -3491,7 +3798,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7.5%
 |4%
 | style="background:#C1CCE1;" |'''30%'''
-|–
 |–
 |-
 | rowspan="3" style="background:#80fcd4;" ;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf OpinionWay]
@@ -3518,7 +3824,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |2%
 | style="background:#C1CCE1;" |'''32%'''
-|–
 |2%
 |-
 |1%
@@ -3542,7 +3847,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |3%
 | style="background:#C1CCE1;" |'''33%'''
-|–
 |2%
 |-
 |<1%
@@ -3566,7 +3870,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |2%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |2%
 |-
 | rowspan="5" style="background:GreenYellow;"|[https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-marine-le-pen-en-leger-recul-pour-la-premiere-fois-jean-luc-melenchon-se-stabilise-aux-portes-du-second-tour-7900671878 Harris Interactive]
@@ -3593,7 +3896,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |2%
 | style="background:#C1CCE1;" |'''33%'''
-|–
 |5%
 |-
 |1%
@@ -3617,7 +3919,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |3%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |5%
 |-
 |1%
@@ -3641,7 +3942,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |9%
 |2%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |5%
 |-
 |1%
@@ -3665,7 +3965,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |9%
 |2%
 | style="background:#C1CCE1;" |'''33%'''
-|–
 |5%
 |-
 |1%
@@ -3689,7 +3988,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10%
 |2%
 | style="background:#C1CCE1;" |'''36%'''
-|–
 |5%
 |-
 | rowspan="3" style="background:#80fcd4;" ;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf OpinionWay]
@@ -3716,7 +4014,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |2%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |4%
 |-
 |1%
@@ -3740,7 +4037,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |12%
 |2%
 | style="background:#C1CCE1;" |'''33%'''
-|–
 |4%
 |-
 |1%
@@ -3764,7 +4060,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10%
 |3%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |4%
 |-
 | rowspan="6" style="background:#04FBF4;" |[https://www.ipsos.com/fr-fr/presidentielle-2027-le-point-7-mois-du-scrutin Ipsos]
@@ -3791,7 +4086,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |2%
 | style="background:#C1CCE1;" |'''33%'''
-|–
 |4%
 |-
 |0.5%
@@ -3815,7 +4109,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |2%
 | style="background:#C1CCE1;" |'''33.5%'''
-|–
 |4%
 |-
 |0.5%
@@ -3839,7 +4132,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10%
 |2%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |4.5%
 |-
 |0.5%
@@ -3863,7 +4155,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 |2%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |4%
 |-
 |0.5%
@@ -3887,7 +4178,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7.5%
 |2%
 | style="background:#C1CCE1;" |'''34.5%'''
-|–
 |4%
 |-
 |0.5%
@@ -3911,7 +4201,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10.5%
 |2.5%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |4.5%
 |-
 |
@@ -3942,7 +4231,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |11%
 |–
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |3%
 |-
 |1%
@@ -3966,7 +4254,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |8%
 |–
 | style="background:#C1CCE1;" |'''33%'''
-|–
 |3%
 |-
 |1%
@@ -3990,7 +4277,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7%
 | –
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |3%
 |-
 | rowspan="6" style="background:#04FBF4;" |[https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf Ipsos]
@@ -4017,7 +4303,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |6%
 |2%
 | style="background:#C1CCE1;" |'''34%'''
-|–
 |3%
 |-
 |0.5%
@@ -4041,7 +4326,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7.5%
 |2%
 | style="background:#C1CCE1;" |'''34.5%'''
-|–
 |3%
 |-
 |0.5%
@@ -4065,7 +4349,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |9.5%
 |2.5%
 | style="background:#C1CCE1;" |'''35%'''
-|–
 |3%
 |-
 |1%
@@ -4089,7 +4372,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |6%
 |2%
 | style="background:#C1CCE1;" |'''34.5%'''
-|–
 |3%
 |-
 |1%
@@ -4113,7 +4395,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7.5%
 |2%
 | style="background:#C1CCE1;" |'''34.5%'''
-|–
 |3%
 |-
 |1%
@@ -4137,7 +4418,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |10%
 |2.5%
 | style="background:#C1CCE1;" |'''36%'''
-|–
 |3.5%
 |-
 | rowspan="3"style="background:#d9fff6;"|[https://www.lepoint.fr/politique/jean-luc-melenchon-aux-portes-du-second-tour-selon-un-sondage-cluster-17-pour-le-point-37HISKBJDRBZZFYP2EYB7PDIXA/ Cluster17]
@@ -4164,7 +4444,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |7.5%
 |3%
 | style="background:#C1CCE1;" |'''30%'''
-|–
 |3.5%
 |-
 |1%
@@ -4188,7 +4467,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |9%
 |3%
 | style="background:#C1CCE1;" |'''31.5%'''
-|–
 |4%
 |-
 |1%
@@ -4212,7 +4490,6 @@ If a candidate receives an absolute majority of the votes (excluding blank and v
 |6.5%
 |2%
 | style="background:#C1CCE1;" |'''29%'''
-|–
 |3%
 |-
 |}
@@ -7634,29 +7911,59 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 ! style="background:{{party color|Miscellaneous right}};"|
 ! style="background:{{party color|National Rally (France)}};" |
 |-
+| style="background:#FFCCCC;"|[https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf Ifop]
+| {{Opdrts|14|16|Dec|2026|year}}
+| 1,694
+|49%
+| style="background:#C1CCE1;" |'''51%'''
+|-
+| style="background:#80fcd4;" |[https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la OpinionWay]
+| {{Opdrts|14|15|December|2026|year}}
+| 1,032
+| style="background:#DFE8FF;"| '''51%'''
+|49%
+|-
+| style="background:#fff89c;" |[https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html YouGov]
+| {{Opdrts|9|15|Dec|2026|year}}
+| 1,045
+|47%
+| style="background:#C1CCE1;" |'''53%'''
+|-
+| style="background:#CAD5F7;" |[https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/ Elabe]
+| {{Opdrts|10|11|Dec|2026|year}}
+| 1,694
+| style="background:#DFE8FF;"| '''50.5%'''
+|49.5%
+|-
+| style="background:#FFCCCC;" |[https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf Ifop]
+| {{Opdrts|7|9|Dec|2026|year}}
+| 1,694
+| style="background:#DFE8FF;"| '''50%'''
+| style="background:#C1CCE1;" |'''50%'''
+|-
 | style="background:#FFCCFF;" |[https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf Odoxa]
 | {{Opdrts|2|3|December|2026|year}}
 | 1,303
-| style="background:#C9E0F0;"| '''53%'''
+| style="background:#DFE8FF;"| '''53%'''
 |47%
 |-
 | style="background:GreenYellow;"|[https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf Harris Interactive]
 | {{Opdrts|2|3|December|2026|year}}
 | 2,103
-| style="background:#C9E0F0;"| '''50%'''
+| style="background:#DFE8FF;"| '''50%'''
 | style="background:#C1CCE1;" |'''50%'''
 |-
 | style="background:#FFCCCC;"|[https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf Ifop]
 | {{Opdrts|27|30|Nov|2026|year}}
 | 1,694
 |47%
-|style="background:#C1CCE1;" |'''53%'''
+| style="background:#C1CCE1;" |'''53%'''
 |-
 | style="background:#80fcd4;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf OpinionWay]
 | {{Opdrts|25|26|Nov|2026|year}}
 | 912
 |45%
-|style="background:#C1CCE1;" |'''55%'''
+| style="background:#C1CCE1;" |'''55%'''
 |}
 
 === Mélenchon vs. Le Pen ===
@@ -7927,19 +8234,19 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 | style="background:#CAD5F7;"|[https://elabe.fr/fichier-pdf/12955-20260328_elabe_bfmtv_la-tribune-dimanche_election-presidentielle-2027/ Elabe]
 | {{Opdrts|25|27|Mar|2026|year}}
 | 1,504
-| style="background:#AFAFD7;" |'''53%'''
+| style="background:#D8D8F4;" |'''53%'''
 |47%
 |-
 | style="background:#FFCCFF;" |[https://www.odoxa.fr/sondage/presidentielle-le-pen-ou-bardella-seraient-en-tete-au-premier-tour-mais-battus-par-philippe-au-second/ Odoxa]
 |{{Opdrts|23|24|Apr|2025|year}}
 |1,005
-| style="background:#AFAFD7;" |'''54%'''
+| style="background:#D8D8F4;" |'''54%'''
 |46%
 |-
 |style="background:#FFCCCC;" |[https://observatoire-hexagone.org/wp-content/uploads/2025/05/20250502_Hexagone_Grande-Enquete-Electorale-2025.pdf Ifop/Hexagone]
 |{{Opdrts|11|18|Apr|2025|year}}
 |9,128
-| style="background:#AFAFD7;" | '''52%'''
+| style="background:#D8D8F4;" | '''52%'''
 |48%
 |-
 |style="background:#FFCCCC;" |[https://www.ifop.com/wp-content/uploads/2024/04/120799-Resultats-ensemble.pdf Ifop]
@@ -7951,7 +8258,7 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 | rowspan="1" style="background:#FFCCCC;" |[https://www.ifop.com/wp-content/uploads/2024/02/120604-Resultats.pdf Ifop]
 | rowspan="1" {{Opdrts|31|1|Feb|2024|year}}
 | rowspan="1" |1,081
-| style="background:#AFAFD7;" |'''50%'''
+| style="background:#D8D8F4;" |'''50%'''
 | style="background:#C1CCE1;" |'''50%'''
 |}
 
@@ -8120,56 +8427,6 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 | style="background:#C1CCE1;" |'''51%'''
 |}
 
-=== Ruffin vs. Le Pen ===
-{| class="wikitable sortable" style="text-align:center;font-size:95%;line-height:14px;"
-|- 
-! rowspan="3" | Polling<br />firm
-! rowspan="3" |Fieldwork<br />date
-! rowspan="3" | Sample<br />size
-![[File:François Ruffin (cropped).jpg|80x80px]]
-![[File:Marine Le Pen VIVA 24 (cropped).jpg|80x80px]]
-|-
-!{{small|[[François Ruffin|Ruffin]]<br/>{{small|{{ill|Picardie Debout|lt=PD|fr|Picardie debout}}}}}}
-!{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
-|-
-! style="background:{{party color|Picardie debout}};" |
-! style="background:{{party color|National Rally (France)}};" |
-|-
-| style="background:#d9fff6;" rowspan="1" |[http://www.commission-des-sondages.fr/notices/files/notices/2024/avril/9753-pdt-ruffin-cluster-17-picardie-debout-21-avril-2024.pdf Cluster17]
-| rowspan="1" | 2–5 Apr 2024
-| rowspan="1" |1,686
-| style="background:#EBC1BC;" |'''50%'''
-| style="background:#C1CCE1;" |'''50%'''
-|}
-
-=== Hollande vs. Le Pen ===
-{| class="wikitable sortable" style="text-align:center;font-size:95%;line-height:14px;"
-|- 
-! rowspan="3" | Polling<br />firm
-! rowspan="3" |Fieldwork<br />date
-! rowspan="3" | Sample<br />size
-![[File:François Hollande - 2017 (27869823159) (cropped 2).jpg|80x80px]]
-![[File:Marine Le Pen à Mormant-sur-Vernisson le 9 juin 2025 (cropped).jpg|80x80px]]
-|-
-!{{small|[[François Hollande|Hollande]]<br/>{{small|[[Parti Socialiste (France)|PS]]}}}}
-!{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
-|-
-! style="background:{{party color|Socialist Party (France)}};" |
-! style="background:{{party color|National Rally (France)}};" |
-|-
-| style="background:#FFCCCC;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf Ifop]
-| {{Opdrts|17|19|Oct|2026|year}}
-| 1,928
-|41%
-|style="background:#C1CCE1;" |'''59%'''
-|-
-| style="background:#FFCCCC;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf Ifop]
-| {{Opdrts|24|25|Aug|2026|year}}
-| 1,598
-|46%
-|style="background:#C1CCE1;" |'''54%'''
-|}
-
 === Retailleau vs. Le Pen ===
 {| class="wikitable sortable" style="text-align:center;font-size:95%;line-height:14px;"
 |- 
@@ -8230,13 +8487,13 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 | style="background:#FFCCFF;" |[https://www.odoxa.fr/sondage/spectaculaire-come-back-dedouard-philippe-il-remporterait-aujourdhui-la-presidentielle/ Odoxa]
 | {{Opdrts|25|26|Mar|2026|year}}
 | 1,005
-| style="background:#AFAFD7;" |'''52%'''
+| style="background:#D8D8F4;" |'''52%'''
 |48%
 |-
 | style="background:#CAD5F7;"|[https://elabe.fr/fichier-pdf/12955-20260328_elabe_bfmtv_la-tribune-dimanche_election-presidentielle-2027/ Elabe]
 | {{Opdrts|25|27|Mar|2026|year}}
 | 1,504
-| style="background:#AFAFD7;" |'''51.5%'''
+| style="background:#D8D8F4;" |'''51.5%'''
 |48.5%
 |-
 | style="background:#FFCCFF;" |[https://www.odoxa.fr/sondage/jordan-bardella-est-la-personnalite-politique-preferee-des-francais-et-remporterait-la-presidentielle-si-elle-avait-lieu-dimanche-prochain/ Odoxa]
@@ -8248,13 +8505,13 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 | style="background:#FFCCFF;" |[https://www.odoxa.fr/sondage/presidentielle-le-pen-ou-bardella-seraient-en-tete-au-premier-tour-mais-battus-par-philippe-au-second/ Odoxa]
 |{{Opdrts|23|24|Apr|2025|year}}
 |1,005
-| style="background:#AFAFD7;" |'''54%'''
+| style="background:#D8D8F4;" |'''54%'''
 |46%
 |-
 |style="background:#FFCCCC;" |[https://observatoire-hexagone.org/wp-content/uploads/2025/05/20250502_Hexagone_Grande-Enquete-Electorale-2025.pdf Ifop/Hexagone]
 |{{Opdrts|11|18|Apr|2025|year}}
 |9,128
-| style="background:#AFAFD7;" |'''50%'''
+| style="background:#D8D8F4;" |'''50%'''
 | style="background:#C1CCE1;" |'''50%'''
 |}
 
@@ -8386,6 +8643,55 @@ This round occurs if no candidate earns an absolute majority of the votes (exclu
 |9,128
 | 47%
 | style="background:#C1CCE1;" |'''53%'''
+|}
+=== Ruffin vs. Le Pen ===
+{| class="wikitable sortable" style="text-align:center;font-size:95%;line-height:14px;"
+|- 
+! rowspan="3" | Polling<br />firm
+! rowspan="3" |Fieldwork<br />date
+! rowspan="3" | Sample<br />size
+![[File:François Ruffin (cropped).jpg|80x80px]]
+![[File:Marine Le Pen VIVA 24 (cropped).jpg|80x80px]]
+|-
+!{{small|[[François Ruffin|Ruffin]]<br/>{{small|{{ill|Picardie Debout|lt=PD|fr|Picardie debout}}}}}}
+!{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
+|-
+! style="background:{{party color|Picardie debout}};" |
+! style="background:{{party color|National Rally (France)}};" |
+|-
+| style="background:#d9fff6;" rowspan="1" |[http://www.commission-des-sondages.fr/notices/files/notices/2024/avril/9753-pdt-ruffin-cluster-17-picardie-debout-21-avril-2024.pdf Cluster17]
+| rowspan="1" | 2–5 Apr 2024
+| rowspan="1" |1,686
+| style="background:#EBC1BC;" |'''50%'''
+| style="background:#C1CCE1;" |'''50%'''
+|}
+
+=== Hollande vs. Le Pen ===
+{| class="wikitable sortable" style="text-align:center;font-size:95%;line-height:14px;"
+|- 
+! rowspan="3" | Polling<br />firm
+! rowspan="3" |Fieldwork<br />date
+! rowspan="3" | Sample<br />size
+![[File:François Hollande - 2017 (27869823159) (cropped 2).jpg|80x80px]]
+![[File:Marine Le Pen à Mormant-sur-Vernisson le 9 juin 2025 (cropped).jpg|80x80px]]
+|-
+!{{small|[[François Hollande|Hollande]]<br/>{{small|[[Parti Socialiste (France)|PS]]}}}}
+!{{small|[[Marine Le Pen|Le Pen]]<br/>{{small|[[National Rally|RN]]}}}}
+|-
+! style="background:{{party color|Socialist Party (France)}};" |
+! style="background:{{party color|National Rally (France)}};" |
+|-
+| style="background:#FFCCCC;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf Ifop]
+| {{Opdrts|17|19|Oct|2026|year}}
+| 1,928
+|41%
+|style="background:#C1CCE1;" |'''59%'''
+|-
+| style="background:#FFCCCC;"|[https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf Ifop]
+| {{Opdrts|24|25|Aug|2026|year}}
+| 1,598
+|46%
+|style="background:#C1CCE1;" |'''54%'''
 |}
 
 == Scenario polling ==

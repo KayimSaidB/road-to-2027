@@ -1,6 +1,71 @@
 {
 "Lisnard vs. Le Pen": [
 {
+"firm": "Ifop",
+"url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+"start": "2026-12-14",
+"date": "2026-12-16",
+"sample": 1694,
+"scenarios": [
+{
+"David Lisnard": 49.0,
+"Marine Le Pen": 51.0
+}
+]
+},
+{
+"firm": "OpinionWay",
+"url": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la",
+"start": "2026-12-14",
+"date": "2026-12-15",
+"sample": 1032,
+"scenarios": [
+{
+"David Lisnard": 51.0,
+"Marine Le Pen": 49.0
+}
+]
+},
+{
+"firm": "YouGov",
+"url": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+"start": "2026-12-09",
+"date": "2026-12-15",
+"sample": 1045,
+"scenarios": [
+{
+"David Lisnard": 47.0,
+"Marine Le Pen": 53.0
+}
+]
+},
+{
+"firm": "Elabe",
+"url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+"start": "2026-12-10",
+"date": "2026-12-11",
+"sample": 1694,
+"scenarios": [
+{
+"David Lisnard": 50.5,
+"Marine Le Pen": 49.5
+}
+]
+},
+{
+"firm": "Ifop",
+"url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+"start": "2026-12-07",
+"date": "2026-12-09",
+"sample": 1694,
+"scenarios": [
+{
+"David Lisnard": 50.0,
+"Marine Le Pen": 50.0
+}
+]
+},
+{
 "firm": "Odoxa",
 "url": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf",
 "start": "2026-12-02",
@@ -919,49 +984,6 @@
 ]
 }
 ],
-"Ruffin vs. Le Pen": [
-{
-"firm": "Cluster17",
-"url": "http://www.commission-des-sondages.fr/notices/files/notices/2024/avril/9753-pdt-ruffin-cluster-17-picardie-debout-21-avril-2024.pdf",
-"start": null,
-"date": "2024-04-05",
-"sample": 1686,
-"scenarios": [
-{
-"François Ruffin": 50.0,
-"Marine Le Pen": 50.0
-}
-]
-}
-],
-"Hollande vs. Le Pen": [
-{
-"firm": "Ifop",
-"url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
-"start": "2026-10-17",
-"date": "2026-10-19",
-"sample": 1928,
-"scenarios": [
-{
-"François Hollande": 41.0,
-"Marine Le Pen": 59.0
-}
-]
-},
-{
-"firm": "Ifop",
-"url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf",
-"start": "2026-08-24",
-"date": "2026-08-25",
-"sample": 1598,
-"scenarios": [
-{
-"François Hollande": 46.0,
-"Marine Le Pen": 54.0
-}
-]
-}
-],
 "Retailleau vs. Le Pen": [
 {
 "firm": "Ifop",
@@ -1230,6 +1252,49 @@
 {
 "Bruno Retailleau": 47.0,
 "Jordan Bardella": 53.0
+}
+]
+}
+],
+"Ruffin vs. Le Pen": [
+{
+"firm": "Cluster17",
+"url": "http://www.commission-des-sondages.fr/notices/files/notices/2024/avril/9753-pdt-ruffin-cluster-17-picardie-debout-21-avril-2024.pdf",
+"start": null,
+"date": "2024-04-05",
+"sample": 1686,
+"scenarios": [
+{
+"François Ruffin": 50.0,
+"Marine Le Pen": 50.0
+}
+]
+}
+],
+"Hollande vs. Le Pen": [
+{
+"firm": "Ifop",
+"url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+"start": "2026-10-17",
+"date": "2026-10-19",
+"sample": 1928,
+"scenarios": [
+{
+"François Hollande": 41.0,
+"Marine Le Pen": 59.0
+}
+]
+},
+{
+"firm": "Ifop",
+"url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf",
+"start": "2026-08-24",
+"date": "2026-08-25",
+"sample": 1598,
+"scenarios": [
+{
+"François Hollande": 46.0,
+"Marine Le Pen": 54.0
 }
 ]
 }
