@@ -1,5 +1,227 @@
 [
 {
+"firm": "Harris Interactive",
+"url": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381",
+"start": "2026-12-15",
+"date": "2026-12-17",
+"sample": 2059,
+"scenarios": [
+{
+"Nathalie Arthaud": 1.0,
+"Jean-Luc Mélenchon": 19.0,
+"Fabien Roussel": 1.0,
+"Raphaël Glucksmann": 10.0,
+"Gabriel Attal": 5.0,
+"Teddy Riner": 1.0,
+"Dominique de Villepin": 2.0,
+"Édouard Philippe": 6.0,
+"David Lisnard": 17.0,
+"Bruno Retailleau": 3.0,
+"Nicolas Dupont-Aignan": 1.0,
+"Marine Le Pen": 31.0,
+"Éric Zemmour": 3.0
+},
+{
+"Nathalie Arthaud": 1.0,
+"Jean-Luc Mélenchon": 19.0,
+"Fabien Roussel": 2.0,
+"Raphaël Glucksmann": 10.0,
+"Teddy Riner": 1.0,
+"Dominique de Villepin": 2.0,
+"Édouard Philippe": 8.0,
+"David Lisnard": 18.0,
+"Bruno Retailleau": 3.0,
+"Nicolas Dupont-Aignan": 1.0,
+"Marine Le Pen": 31.0,
+"Éric Zemmour": 4.0
+},
+{
+"Nathalie Arthaud": 1.0,
+"Jean-Luc Mélenchon": 18.0,
+"Fabien Roussel": 2.0,
+"Raphaël Glucksmann": 11.0,
+"Gabriel Attal": 6.0,
+"Teddy Riner": 1.0,
+"Dominique de Villepin": 2.0,
+"David Lisnard": 18.0,
+"Bruno Retailleau": 4.0,
+"Nicolas Dupont-Aignan": 1.0,
+"Marine Le Pen": 32.0,
+"Éric Zemmour": 4.0
+}
+]
+},
+{
+"firm": "Ifop",
+"url": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+"start": "2026-12-14",
+"date": "2026-12-16",
+"sample": 1605,
+"scenarios": [
+{
+"Nathalie Arthaud": 0.5,
+"Jean-Luc Mélenchon": 19.0,
+"Fabien Roussel": 2.0,
+"Natacha Polony": 1.0,
+"Raphaël Glucksmann": 11.5,
+"Gabriel Attal": 3.0,
+"Teddy Riner": 1.0,
+"Dominique de Villepin": 1.5,
+"Édouard Philippe": 6.0,
+"David Lisnard": 17.0,
+"Bruno Retailleau": 2.5,
+"Nicolas Dupont-Aignan": 1.0,
+"Marine Le Pen": 31.5,
+"Éric Zemmour": 2.5
+},
+{
+"Nathalie Arthaud": 0.0,
+"Jean-Luc Mélenchon": 20.0,
+"Fabien Roussel": 2.5,
+"Raphaël Glucksmann": 12.0,
+"Dominique de Villepin": 2.0,
+"Édouard Philippe": 8.0,
+"David Lisnard": 18.5,
+"Nicolas Dupont-Aignan": 1.0,
+"Marine Le Pen": 33.0,
+"Éric Zemmour": 3.0
+},
+{
+"Nathalie Arthaud": 0.5,
+"Jean-Luc Mélenchon": 21.5,
+"Fabien Roussel": 3.0,
+"Raphaël Glucksmann": 15.5,
+"Édouard Philippe": 16.5,
+"Nicolas Dupont-Aignan": 2.5,
+"Marine Le Pen": 35.5,
+"Éric Zemmour": 5.0
+},
+{
+"Nathalie Arthaud": 0.0,
+"Jean-Luc Mélenchon": 21.5,
+"Fabien Roussel": 3.0,
+"Raphaël Glucksmann": 15.0,
+"David Lisnard": 23.0,
+"Nicolas Dupont-Aignan": 2.0,
+"Marine Le Pen": 33.0,
+"Éric Zemmour": 2.5
+}
+]
+},
+{
+"firm": "Opinionway",
+"url": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la",
+"start": "2026-12-14",
+"date": "2026-12-15",
+"sample": 1032,
+"scenarios": [
+{
+"Nathalie Arthaud": 1.0,
+"Jean-Luc Mélenchon": 19.0,
+"Fabien Roussel": 1.0,
+"Raphaël Glucksmann": 12.0,
+"Gabriel Attal": 2.0,
+"Teddy Riner": 1.0,
+"Dominique de Villepin": 2.0,
+"Édouard Philippe": 7.0,
+"David Lisnard": 18.0,
+"Bruno Retailleau": 3.0,
+"Nicolas Dupont-Aignan": 1.0,
+"Marine Le Pen": 32.0,
+"Éric Zemmour": 2.0
+}
+]
+},
+{
+"firm": "Yougov",
+"url": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+"start": "2026-12-09",
+"date": "2026-12-15",
+"sample": 1045,
+"scenarios": [
+{
+"Nathalie Arthaud": 1.0,
+"Jean-Luc Mélenchon": 13.0,
+"Fabien Roussel": 2.0,
+"Natacha Polony": 1.0,
+"Marine Tondelier": 2.0,
+"Raphaël Glucksmann": 12.0,
+"Gabriel Attal": 3.0,
+"Teddy Riner": 1.0,
+"Dominique de Villepin": 2.0,
+"Édouard Philippe": 6.0,
+"David Lisnard": 14.0,
+"Bruno Retailleau": 4.0,
+"Nicolas Dupont-Aignan": 2.0,
+"Marine Le Pen": 32.0,
+"Éric Zemmour": 4.0
+},
+{
+"Nathalie Arthaud": 2.0,
+"Jean-Luc Mélenchon": 14.0,
+"Fabien Roussel": 3.0,
+"Marine Tondelier": 2.0,
+"Raphaël Glucksmann": 12.0,
+"Dominique de Villepin": 4.0,
+"Édouard Philippe": 7.0,
+"David Lisnard": 17.0,
+"Nicolas Dupont-Aignan": 2.0,
+"Marine Le Pen": 33.0,
+"Éric Zemmour": 4.0
+},
+{
+"Nathalie Arthaud": 1.0,
+"Jean-Luc Mélenchon": 16.0,
+"Fabien Roussel": 3.0,
+"Raphaël Glucksmann": 14.0,
+"Dominique de Villepin": 5.0,
+"David Lisnard": 20.0,
+"Nicolas Dupont-Aignan": 3.0,
+"Marine Le Pen": 35.0,
+"Éric Zemmour": 4.0
+},
+{
+"Nathalie Arthaud": 2.0,
+"Jean-Luc Mélenchon": 16.0,
+"Fabien Roussel": 3.0,
+"Raphaël Glucksmann": 15.0,
+"Dominique de Villepin": 5.0,
+"Édouard Philippe": 12.0,
+"Nicolas Dupont-Aignan": 4.0,
+"Marine Le Pen": 39.0,
+"Éric Zemmour": 5.0
+},
+{
+"Nathalie Arthaud": 1.0,
+"Jean-Luc Mélenchon": 15.0,
+"Fabien Roussel": 3.0,
+"Marine Tondelier": 3.0,
+"Raphaël Glucksmann": 12.0,
+"Gabriel Attal": 5.0,
+"Dominique de Villepin": 3.0,
+"David Lisnard": 18.0,
+"Nicolas Dupont-Aignan": 2.0,
+"Marine Le Pen": 34.0,
+"Éric Zemmour": 4.0
+},
+{
+"Nathalie Arthaud": 2.0,
+"Jean-Luc Mélenchon": 15.0,
+"Fabien Roussel": 3.0,
+"Marine Tondelier": 2.0,
+"Raphaël Glucksmann": 12.0,
+"Gabriel Attal": 4.0,
+"Dominique de Villepin": 2.0,
+"Édouard Philippe": 5.0,
+"David Lisnard": 15.0,
+"Bruno Retailleau": 4.0,
+"Nicolas Dupont-Aignan": 3.0,
+"Marine Le Pen": 31.0,
+"Éric Zemmour": 3.0
+}
+]
+},
+{
 "firm": "Elabe",
 "url": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
 "start": "2026-12-10",
