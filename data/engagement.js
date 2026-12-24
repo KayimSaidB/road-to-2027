@@ -1,6 +1,6 @@
 /* Généré par scripts/update_engagement.py (Instagram, Business Discovery). Ne pas éditer à la main. */
 window.ENGAGEMENT = {
- "updated": "2026-12-21",
+ "updated": "2026-12-24",
  "method": {
   "window_days": [
    14,
